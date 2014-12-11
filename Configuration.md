@@ -1,5 +1,3 @@
-# Configuration
-
 Configuration is divided into multiple files, below is out-lined the most basic usage of each.
 
 ## config.yml
@@ -81,7 +79,7 @@ version: '2.0.1 Do not change'
 allowChallenges: true
 broadcastCompletion: true
 broadcastText: '§6'
-ranks: Easy Medium Hard Master
+ranks: 'Easy Medium Hard Master'
 requirePreviousRank: true
 rankLeeway: 1
 defaultResetInHours: 144
@@ -127,13 +125,9 @@ challengeList:
     requiredItems: '26:1 58:1 20:1 64:1 61:1 47:1 50:1'
     takeItems: false
     itemReward: '84:1 2267:1 22:10'
-    rewardText: 1 jukebox, 1 music disk and 10 lapis lazuli blocks
+    rewardText: '1 jukebox, 1 music disk and 10 lapis lazuli blocks'
     currencyReward: 100
     xpReward: 100
     permissionReward: none
     repeatable: false
-    repeatItemReward: ''
-    repeatRewardText: ''
-    repeatCurrencyReward: 0
-    repeatXpReward: 0
 ```
