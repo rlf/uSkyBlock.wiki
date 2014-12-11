@@ -1,0 +1,3 @@
+To get started, use the `/is` command to bring up the uSkyBlock GUI
+
+...
