@@ -1,11 +1,11 @@
 Quick overview over the various releases and the features contained in each.
 For the actual downloads, checkout https://github.com/rlf/uSkyBlock/releases
 
-## v2.0.2 - _IDEA PHASE_
+## Future Features (not yet planned)
 * Localization support
 * More than 4 ranks of challenges
 
-## v2.0.1 - PLANNING
+## v2.0.1 - PLANNED
 * First Open-Source release
 * UUID Support
 * Robust GUI
