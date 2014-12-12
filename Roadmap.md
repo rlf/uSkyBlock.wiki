@@ -3,7 +3,7 @@ This document outlines the "way ahead", what major milestones are we looking int
 # Features
 
 * UUID Support
-* Localization
+* Localization (Issue #30)
 
 # Other
 
