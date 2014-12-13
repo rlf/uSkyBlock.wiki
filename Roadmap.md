@@ -4,6 +4,7 @@ This document outlines the "way ahead", what major milestones are we looking int
 
 * UUID Support
 * Localization (Issue #30)
+* MySQL Support
 
 # Other
 
