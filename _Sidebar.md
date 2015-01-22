@@ -1,1 +1,1 @@
-[[1. Getting Started]]
+**[[Home|1. Getting Started]]**
