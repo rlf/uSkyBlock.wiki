@@ -49,11 +49,11 @@ Keys in the `blockValues` section controls how blocks are treated.
 
 The values have a special meaning for this section.
 
-*positive-decimals* - Are simply the score assigned to each block of the designated type (see about keys above).
+**positive-decimals** - Are simply the score assigned to each block of the designated type (see about keys above).
 
-*'-1'* - Is used for _sub-types_ to mean _share count/values with the base-block ID (`<id>:0`).
+**`-1`** - Is used for _sub-types_ to mean _share count/values with the base-block ID (`<id>:0`).
 
-*'-<num>'* - Is used to group different blocks together (for sharing limits or diminishing-returns).
+**`-<num>`** - Is used to group different blocks together (for sharing limits or diminishing-returns).
 
 I.e.
 ```yml
