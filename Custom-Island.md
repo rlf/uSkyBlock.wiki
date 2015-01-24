@@ -17,13 +17,13 @@ Now World-Edit will have placed a schematic in your `/plugins/WorldEdit/schemati
 ## Installing the Schematic in uSkyBlock
 1. Copy the schematic to your `/plugins/uSkyBlock/schematics` folder.
 1. Make sure to change the `config.yml` to name the schematic:
-    ```yml
+```yml
       island:
         # [filename] The schematic to use for island generation.
         # Put your schematic in the 'uSkyBlock/schematics' folder,
         # you don't need to add the '.schematic' part below.
         schematicName: MyIsland
-    ```
+```
 1. Reload config `/usb reload`
 
 Tada, now players should get your custom made schematic when they do `/is create`.
