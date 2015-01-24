@@ -21,7 +21,7 @@ And in your dependency-section:
 <dependency>
   <groupId>us.talabrek.ultimateskyblock</groupId>
   <artifactId>uSkyBlock</artifactId>
-  <version>2.1.1</version>
+  <version>2.1.6</version>
   <classifier>api</classifier>
 </dependency>
 ```
