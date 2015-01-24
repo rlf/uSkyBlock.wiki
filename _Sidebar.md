@@ -1,5 +1,7 @@
-1. [[Getting Started|Home]]
-  1. [[Installation]]
+**[[Getting Started|Home]]**
+
+  **[[Installation]]**
+
   1. [[Configuration]]
     1. [[config.yml]]
     1. [[challenges.yml]]
