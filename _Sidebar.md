@@ -6,6 +6,8 @@
     * [[levelConfig.yml]]
   * [[Permissions]]
   * [[Usage]]
+* Advanced
+  * [[Custom Island Schematic|Custom-Island]]
 * Development / Contributing
   * [[Compiling]]
   * [[uSkyBlock API|uSkyBlock-API]]
