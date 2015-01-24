@@ -1,2 +1,2 @@
-**[[1. Getting Started|Home]]**
-**[[A. uSkyBlock API|uSkyBlock-API]]**
+1. [[Getting Started|Home]]
+1. [[uSkyBlock API|uSkyBlock-API]]
