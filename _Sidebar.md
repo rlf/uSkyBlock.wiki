@@ -1,7 +1,7 @@
 1. [[Getting Started|Home]]
   1. [[Installation]]
   1. [[Configuration]]
-  2. [[Permission]]
+  2. [[Permissions]]
   1. [[Usage]]
 1. Development / Contributing
   1. [[Compiling]]
