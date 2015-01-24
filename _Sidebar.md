@@ -1,3 +1,10 @@
 1. [[Getting Started|Home]]
   1. [[Installation]]
-2. [[uSkyBlock API|uSkyBlock-API]]
+  1. [[Configuration]]
+  2. [[Permission]]
+  1. [[Usage]]
+1. Development / Contributing
+  1. [[Compiling]]
+  1. [[uSkyBlock API|uSkyBlock-API]]
+1. [[Test]]
+  1. [[Test Cases]]
