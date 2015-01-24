@@ -15,6 +15,7 @@ Rules:
 Now World-Edit will have placed a schematic in your `/plugins/WorldEdit/schematics` folder.
 
 ## Installing the Schematic in uSkyBlock
+
 * Copy the schematic to your `/plugins/uSkyBlock/schematics` folder.
 * Make sure to change the `config.yml` to name the schematic:
 ```yml
@@ -29,14 +30,15 @@ Now World-Edit will have placed a schematic in your `/plugins/WorldEdit/schemati
 Tada, now players should get your custom made schematic when they do `/is create`.
 
 ## Controlling access to custom-islands
+
 uSkyBlock will chose the "best-match" as an island for any player performing `/is create`.
 
 The rules will follow this:
-1. Does the player have permission `usb.schematic.<schematic-name>`?
+* Does the player have permission `usb.schematic.<schematic-name>`?
   * Use this schematic as island
-1. Does any of the schematics match the `options.island.schematicName` name?
+* Does any of the schematics match the `options.island.schematicName` name?
   * Use this schematic as island
-1. Is `options.island.useOldIslands` set?
+* Is `options.island.useOldIslands` set?
   * Generate a skySMP like island
-1. Else
+* Else
   * Generate the default uSkyBlock island
