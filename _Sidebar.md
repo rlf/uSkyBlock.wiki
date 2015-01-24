@@ -1,3 +1,3 @@
 1. [[Getting Started|Home]]
-A. [[uSkyBlock API|uSkyBlock-API]]
-A. [[uSkyBlock API|uSkyBlock-API]]
+1.1 [[Installation]]
+2. [[uSkyBlock API|uSkyBlock-API]]
