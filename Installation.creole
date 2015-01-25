@@ -1,4 +1,3 @@
-===**Installation**
 
 Just place the .jar in your plugins directory and (re)start the server. The skyblock world, config, and all other files are automatically generated.
  
