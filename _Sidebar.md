@@ -4,7 +4,7 @@
     * [[config.yml]]
     * [[challenges.yml]]
     * [[levelConfig.yml]]
-  * [[Permissions]]
+  * [[Commands & Permissions]]
   * [[Usage]]
 * Advanced
   * [[Custom Island Schematic|Custom-Island]]
