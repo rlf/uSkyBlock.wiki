@@ -14,3 +14,4 @@
   * [[uSkyBlock API|uSkyBlock-API]]
 * [[Test]]
   * [[Test Cases]]
+  * [[Release Verification]]
