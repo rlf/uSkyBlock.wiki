@@ -5,6 +5,7 @@ Rules:
 * Schematic must contain
   * 1 (and only ONE) BEDROCK
   * 1 (or more) Chests (the one closest to bedrock defines the spawn point).
+   * The chest should be within 15 blocks of the bedrock
 
 ## Creating a Schematic
 * Create an island following the above rules.
