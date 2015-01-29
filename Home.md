@@ -5,15 +5,15 @@
 After months of inactivitie were finaly back on track with updating uSkyblock. 
 Unfortunatelly this will mostly without the former developer Talabrek. 
 I would like to thank Talabrek for making this fantastic plugin and his blessing that we can continue this.
-\\
+
 ### What is uSkyblock
 
-uSkyblock is a surviving game that transport you to a small island in mid-air. You need to try and survive with the minimum resources. \\
-You can with the few given items create a cobblestone generator which you can then use to expand your island. \\
-By doing the challenges (command /challenges or /c) you can earn Items, Money, XP and Special permissions. Some of these items you earn are needed to complete the next challenges. \\
-You can play alone or you can invite your friends to build together on your island. \\
-You can set a warp (/is warp [playername] to show off what you have done on your island. This can be turned on or off at the GUI.\\
-You can set your own biome (/is biome [biomename]).\\
+uSkyblock is a surviving game that transport you to a small island in mid-air. You need to try and survive with the minimum resources. <br>
+You can with the few given items create a cobblestone generator which you can then use to expand your island. <br>
+By doing the challenges (command /challenges or /c) you can earn Items, Money, XP and Special permissions. Some of these items you earn are needed to complete the next challenges. <br>
+You can play alone or you can invite your friends to build together on your island. <br>
+You can set a warp (/is warp [playername] to show off what you have done on your island. This can be turned on or off at the GUI.<br>
+You can set your own biome (/is biome [biomename]).<br>
 
 In Talabrek's version there were a lot of questions about the Chest and Ender_Chest in the GUI. This feature is now made optional and can be removed if needed. However I have made an example set (wich can be downloaded from our official [website](http://debocraft.x10.mx/skyblock/) to use to the full extent. 
 
@@ -30,9 +30,9 @@ In Talabrek's version there were a lot of questions about the Chest and Ender_Ch
 
 ### What's new
 
-*We have updated to CraftBukkit/Spigot 1.8 (We re-introduced a 1.7.9/10 version on many request)). 
-*The old default protection has been deleted and WorldGuard has been made the main protection. With WorldGuard we could set some default flag to insure a better protection.
-*An overhaul how the island are created and restarted wich made it more robust.
+* We have updated to CraftBukkit/Spigot 1.8 (We re-introduced a 1.7.9/10 version on many request). 
+* The old default protection has been deleted and WorldGuard has been made the main protection. With WorldGuard we could set some default flag to insure a better protection.
+* An overhaul how the island are created and restarted wich made it more robust.
 
 
 ### Installation
@@ -40,19 +40,19 @@ In Talabrek's version there were a lot of questions about the Chest and Ender_Ch
 Just place the .jar in your plugins directory and (re)start the server. The skyblock world, config, and all other files are automatically generated.
  
 Required for 1.8 server:
-*craftbukkit 1.8
-*Spigot 1.8
+* craftbukkit 1.8
+* Spigot 1.8
 
 Required dependencies are:
-*  WorldEdit v6.xx (get it [here](http://dev.bukkit.org/bukkit-plugins/worldedit/files/60-world-edit-6-0/))
+* WorldEdit v6.xx (get it [here](http://dev.bukkit.org/bukkit-plugins/worldedit/files/60-world-edit-6-0/))
 * WorldGuard v6.xx (get it [here](http://dev.bukkit.org/bukkit-plugins/worldguard/files/45-world-guard-6-0-beta-5/))
 * Vault v1.5.x (get it [here](http://dev.bukkit.org/bukkit-plugins/vault/files/49-vault-1-5-2/))
 
 ***
 
 Required for 1.7.9/10 server:
-*craftbukkit 1.7.9/10
-*Spigot 1.7.9/10
+* craftbukkit 1.7.9/10
+* Spigot 1.7.9/10
 
 Required dependencies are:
 * WorldEdit v5.6.3 (get it [here](http://dev.bukkit.org/bukkit-plugins/worldedit/files/58-world-edit-5-6-3-for-bukkit-1-7-10/))
