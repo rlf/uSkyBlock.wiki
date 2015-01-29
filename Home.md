@@ -1,12 +1,12 @@
-{{http://i.imgur.com/K1wbt4C.jpg|uSkyblock-revived}}
+![uSkyblock-Revived](http://i.imgur.com/K1wbt4C.jpg|uSkyblock-revived)
 
-=== Welcome to uSkyBlock-Revived
+### Welcome to uSkyBlock-Revived
 
 After months of inactivitie were finaly back on track with updating uSkyblock. 
 Unfortunatelly this will mostly without the former developer Talabrek. 
 I would like to thank Talabrek for making this fantastic plugin and his blessing that we can continue this.
 \\
-===What is uSkyblock
+### What is uSkyblock
 
 uSkyblock is a surviving game that transport you to a small island in mid-air. You need to try and survive with the minimum resources. \\
 You can with the few given items create a cobblestone generator which you can then use to expand your island. \\
@@ -15,27 +15,27 @@ You can play alone or you can invite your friends to build together on your isla
 You can set a warp (/is warp [playername] to show off what you have done on your island. This can be turned on or off at the GUI.\\
 You can set your own biome (/is biome [biomename]).\\
 
-In Talabrek's version there were a lot of questions about the Chest and Ender_Chest in the GUI. This feature is now made optional and can be removed if needed. However I have made an example set (wich can be downloaded from our official  [[http://debocraft.x10.mx/skyblock/|website]]) to use to the full extent. 
+In Talabrek's version there were a lot of questions about the Chest and Ender_Chest in the GUI. This feature is now made optional and can be removed if needed. However I have made an example set (wich can be downloaded from our official [website](http://debocraft.x10.mx/skyblock/) to use to the full extent. 
 
-{{http://i.imgur.com/GZ01Pf6.png?2|Skyblock GUI}}    {{http://i.imgur.com/YJgXu7F.png?3|Perk shop}}
+![GUI](http://i.imgur.com/GZ01Pf6.png?2)    ![The Shop GIU](http://i.imgur.com/YJgXu7F.png?3)
 
 
-===What are our plans
+### What are our plans
 
 * We hope to update uSkyblock frequently to ensure that it will be compatible with the latest Craftbukkit/Spigot.
 * Adding new features or recoding the older ones
 * Making it more efficient
 * And many more to come
-\\
 
-===What's new
+
+### What's new
 
 *We have updated to CraftBukkit/Spigot 1.8 (We re-introduced a 1.7.9/10 version on many request)). 
 *The old default protection has been deleted and WorldGuard has been made the main protection. With WorldGuard we could set some default flag to insure a better protection.
 *An overhaul how the island are created and restarted wich made it more robust.
-\\
 
-===Installation
+
+### Installation
 
 Just place the .jar in your plugins directory and (re)start the server. The skyblock world, config, and all other files are automatically generated.
  
@@ -44,23 +44,32 @@ Required for 1.8 server:
 *Spigot 1.8
 
 Required dependencies are:
-* WorldEdit v6.xx (get it[[http://dev.bukkit.org/bukkit-plugins/worldedit/files/60-world-edit-6-0/|here]])
-* WorldGuard v6.xx (get it [[http://dev.bukkit.org/bukkit-plugins/worldguard/files/45-world-guard-6-0-beta-5/|here]])
-* Vault v1.5.x (get it [[http://dev.bukkit.org/bukkit-plugins/vault/files/49-vault-1-5-2/|here]])\\
-----
+*  WorldEdit v6.xx (get it [here](http://dev.bukkit.org/bukkit-plugins/worldedit/files/60-world-edit-6-0/))
+* WorldGuard v6.xx (get it [here](http://dev.bukkit.org/bukkit-plugins/worldguard/files/45-world-guard-6-0-beta-5/))
+* Vault v1.5.x (get it [here](http://dev.bukkit.org/bukkit-plugins/vault/files/49-vault-1-5-2/))
+
+***
+
 Required for 1.7.9/10 server:
 *craftbukkit 1.7.9/10
 *Spigot 1.7.9/10
 
 Required dependencies are:
-* WorldEdit v5.6.3 (get it [[http://dev.bukkit.org/bukkit-plugins/worldedit/files/58-world-edit-5-6-3-for-bukkit-1-7-10/|here]])
-* WorldGuard v5.9 (get it [[http://dev.bukkit.org/bukkit-plugins/worldguard/files/40-world-guard-5-9/|here]])
-* Vault v1.4.1 (get it [[http://dev.bukkit.org/bukkit-plugins/vault/files/47-vault-1-4-1/|here]])\\
+* WorldEdit v5.6.3 (get it [here](http://dev.bukkit.org/bukkit-plugins/worldedit/files/58-world-edit-5-6-3-for-bukkit-1-7-10/))
+* WorldGuard v5.9 (get it [here](http://dev.bukkit.org/bukkit-plugins/worldguard/files/40-world-guard-5-9/))
+* Vault v1.4.1 (get it [here](http://dev.bukkit.org/bukkit-plugins/vault/files/47-vault-1-4-1/))
 
-===How to post an issue
+### Tutorial Video
 
-Posting an issue is for us a way to communicate with our users.\\ 
-All these issue's are taken seriously and checked over and over and then tested again. Due to all different kinds of environments this is a very consuming task for us and we like to ask you to include some information to make our work a bit easier.\\
+<<youtube 0Quu3cBthvk>>
+By Koz4Christ
+This video is <<color red>>**outdated**<</color>>, were waiting for an updated version soon.
+
+
+### How to post an issue
+
+Posting an issue is for us a way to communicate with our users.<br>
+All these issue's are taken seriously and checked over and over and then tested again. Due to all different kinds of environments this is a very consuming task for us and we like to ask you to include some information to make our work a bit easier.
 To assess these issue's we need the following basic information to start with:
 * server version (Craftbukkit/Spigot)
 * uSkyblock version
@@ -68,17 +77,17 @@ To assess these issue's we need the following basic information to start with:
 * WorldGuard version
 * Vault
 
-To make everybodies life easier we added the command <<color green>>/usb version<</color>> (from version v2.2-HF1) which will give you all the info we need to start with.\\
+To make everybodies life easier we added the command **/usb version** (from version v2.2-HF1) which will give you all the info we need to start with.
 
 
-=== 3rd Party Supported Plugins
+### 3rd Party Supported Plugins
 
 The following plugins make use of our API:
 
-*[[http://dev.bukkit.org/bukkit-plugins/scoreboardstats/|ScoreboeardStats]] (update comming soon)
-*[[http://www.spigotmc.org/resources/leaderheads.2079/|LeaderHeads]] (Premium plugin on Spigot)
+* [ScoreboeardStats](http://dev.bukkit.org/bukkit-plugins/scoreboardstats/) (update comming soon)
+* [LeaderHeads](http://www.spigotmc.org/resources/leaderheads.2079/) (Premium plugin on Spigot)
 
-=== Metrics
+### Metrics
 
 This plugin utilizes Hidendra's plugin metrics system, which means that the following information is collected and sent to mcstats.org:
 * A unique identifier
@@ -91,5 +100,4 @@ This plugin utilizes Hidendra's plugin metrics system, which means that the foll
 * The number of players online
 * The Metrics version
 
-{{http://i.mcstats.org/uSkyBlock/Global+Statistics.png|Metrics}}
-
+![Metrics](http://i.mcstats.org/uSkyBlock/Global+Statistics.png)
