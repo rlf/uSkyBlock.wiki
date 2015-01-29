@@ -25,10 +25,11 @@ __Pre:__ Less than 66 cobblestone
 __Pre:__ More than 66 cobblestone
 * `/c c cobblestonegenerator` - Verify message and rewards for 2nd completion
 
-__Pre:__ Make sure theres stuff in inventory and armor in armor-slots and entites on the ground
+__Pre:__ Make sure theres stuff in inventory and armor in armor-slots and entites on the ground and that the island has blocks in all direction (preferably to all 4 corners + blocks at 0 + 255).
 * `/is restart` - Restart island
   * Verify inventory and armory has been cleared.
   * Verify there is no entities on the ground.
+  * Verify that the island blocks were cleared (all the way to all boundaries).
 * `/is level` - Verify the level is shown
 * `/is info` - Verify a list of blocks on the island is shown
 
