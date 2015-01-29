@@ -59,13 +59,6 @@ Required dependencies are:
 * WorldGuard v5.9 (get it [here](http://dev.bukkit.org/bukkit-plugins/worldguard/files/40-world-guard-5-9/))
 * Vault v1.4.1 (get it [here](http://dev.bukkit.org/bukkit-plugins/vault/files/47-vault-1-4-1/))
 
-### Tutorial Video
-
-<<youtube 0Quu3cBthvk>>
-By Koz4Christ
-This video is <<color red>>**outdated**<</color>>, were waiting for an updated version soon.
-
-
 ### How to post an issue
 
 Posting an issue is for us a way to communicate with our users.<br>
