@@ -44,7 +44,7 @@ Required for 1.8 server:
 *Spigot 1.8
 
 Required dependencies are:
-* WorldEdit v6.xx (get it [[http://dev.bukkit.org/bukkit-plugins/worldedit/files/60-world-edit-6-0/|here]])
+* WorldEdit v6.xx (get it[[http://dev.bukkit.org/bukkit-plugins/worldedit/files/60-world-edit-6-0/|here]])
 * WorldGuard v6.xx (get it [[http://dev.bukkit.org/bukkit-plugins/worldguard/files/45-world-guard-6-0-beta-5/|here]])
 * Vault v1.5.x (get it [[http://dev.bukkit.org/bukkit-plugins/vault/files/49-vault-1-5-2/|here]])\\
 ----
