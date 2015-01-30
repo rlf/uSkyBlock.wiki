@@ -71,7 +71,7 @@ To assess these issue's we need the following basic information to start with:
 * Vault
 
 To make everybodies life easier we added the command **/usb version** (from version v2.2-HF1) which will give you all the info we need to start with.
-
+Please do not use the words **"I use/got the latest version"** as this aint telling us anything.
 
 ### 3rd Party Supported Plugins
 
