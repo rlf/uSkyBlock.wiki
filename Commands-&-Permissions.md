@@ -13,7 +13,7 @@ If invoked with arguments (i.e. `/is ?`) the below screendump is shown.
 ![/is help](images/is_page1.png)
 ![/is help 2](images/is_page2.png)
 
-## ´/usb` or (`/dev`)
+## `/usb` or (`/dev`)
 ![/usb](images/usb_page1.png)
 ![/usb ? 2](images/usb_page2.png)
 
