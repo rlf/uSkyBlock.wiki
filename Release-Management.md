@@ -32,3 +32,5 @@ Since we have a Travis CI configured, all that is required to make a release is:
 3. Tag the last commit (`git tag v2.2-HF13b`) and push the tag to GitHub (`git push --tags`).
 
 Travis will now take over, and 3-5 minutes later, a new release will be available under the https://github.com/rlf/uSkyBlock/releases
+
+Once the release has been tested (see [[Test Cases]]) it can be published to Bukkit (Dutchy1001) and Spigot (R4zorax).
