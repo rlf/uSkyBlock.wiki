@@ -9,6 +9,8 @@
 * Advanced
   * [[Custom Island Schematic|Custom-Island]]
   * [[Nether|Nether and uSkyBlock]]
+* FAQ
+  * [[Multiple-use-of-islands]]
 * Development / Contributing
   * [[Compiling]]
   * [[uSkyBlock API|uSkyBlock-API]]
