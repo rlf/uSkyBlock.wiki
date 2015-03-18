@@ -20,4 +20,4 @@ This is an example picture similar as on the uSkyblock server.<br>The "Buy Donor
 
 ![Imgur](http://i.imgur.com/0e113kT.png?1A|help menu)
 
-This is an example picture similar as on the uSkyblock server.<br>The "Island_help" (the wooden sign in the begin GUI).<br> Make an island_help.yml just as you did the perks.yml. This island_help.yml can have all the rules and info you would like your players to know.
+This is an example picture similar as on the uSkyblock server.<br>The "island_help" (the wooden sign in the begin GUI).<br> Make an island_help.yml just as you did the perks.yml. This island_help.yml can have all the rules and info you would like your players to know.
