@@ -11,7 +11,7 @@ This RAR file contains:
 * A command YML.
 * An explanation text file.
 
-The download of these config files will be on the bottum of this page in RAR format.
+The download of these config files will be on the bottum of this page in RAR format.<br>
 A link to these plugins can be found in the "explanation" file.
 
 ---
