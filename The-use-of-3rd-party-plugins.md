@@ -1,6 +1,6 @@
 ![uSkyblock-Revived](http://i.imgur.com/ayEiaCi.jpg|uSkyblock-revived)
 
-### The Help/Buy/Donor perk shop items.
+### The Buy/Donor/Help perk shop items.
 
 The "Buy Perks" is a feature that can be used to let players buy items or special perks for their island.
 To make use of this feature you need an aditional plugin called Chest Command GUI (ChC for short).
