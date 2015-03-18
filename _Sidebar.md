@@ -9,7 +9,8 @@
 * Advanced
   * [[Custom Island Schematic|Custom-Island]]
   * [[Nether|Nether and uSkyBlock]]
-  * [[Chest Command GUI|The-use-of-3rd-party-plugins]]
+  * [[3rd party plugins|The-use-of-3rd-party-plugins#uskyblock-3rd-party-plugins]]
+   * [[Chest Command GUI|The-use-of-3rd-party-plugins#chest-command-gui]]
 * FAQ
   * [[Multiple use of islands]]
 * Development / Contributing
