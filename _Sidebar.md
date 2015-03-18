@@ -10,7 +10,9 @@
   * [[Custom Island Schematic|Custom-Island]]
   * [[Nether|Nether and uSkyBlock]]
   * [[3rd party plugins|The-use-of-3rd-party-plugins#uskyblock-3rd-party-plugins]]
-   ** [[Chest Command GUI|The-use-of-3rd-party-plugins#chest-command-gui]]
+    * [[Chest Command GUI|The-use-of-3rd-party-plugins#chest-command-gui]]
+    * [[Scavenger|The-use-of-3rd-party-plugins#scavenger]]
+    * [[Title Manager|The-use-of-3rd-party-plugins#title-manager]]
 * FAQ
   * [[Multiple use of islands]]
 * Development / Contributing
