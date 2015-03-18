@@ -11,6 +11,8 @@ This RAR file contains:
 * A command YML.
 * An explanation text file.
 
+The download of these config files will be on the bottum of this page in RAR format.
+
 ---
 ### Chest Command GUI.
 
@@ -53,3 +55,6 @@ Due to the long command it has I have given them an alternative in the "commands
 
 All default ranks above the uSkyblock line are from my own server, adjust them to your own liking, not sure that when you delete that section your own ranks will be showing properly(I havent tested that as mine are set this way).
 
+---
+### Download
+Click [here](http://debocraft.x10.mx/skyblock/downloads/uskyblock_extras.rar) for the download.
