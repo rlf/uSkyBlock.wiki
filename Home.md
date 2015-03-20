@@ -15,7 +15,7 @@ You can play alone or you can invite your friends to build together on your isla
 You can set a warp (/is warp [playername] to show off what you have done on your island. This can be turned on or off at the GUI.<br>
 You can set your own biome (/is biome [biomename]).<br>
 
-In Talabrek's version there were a lot of questions about the Chest and Ender_Chest in the GUI. This feature is now made optional and can be removed if needed. However I have made an example set (wich can be downloaded from our official [website](http://debocraft.x10.mx/skyblock/) to use to the full extent. 
+In Talabrek's version there were a lot of questions about the Chest and Ender_Chest in the GUI. This feature is now made optional and can be removed if needed. However I have made an example set (wich can be downloaded from our Wiki page [[3rd party plugins|The-use-of-3rd-party-plugins]]) to use to the full extent. 
 
 ![GUI](http://i.imgur.com/GZ01Pf6.png?2)    ![The Shop GIU](http://i.imgur.com/YJgXu7F.png?3)
 
