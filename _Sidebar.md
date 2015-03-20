@@ -13,6 +13,7 @@
     * [[Chest Command GUI|The-use-of-3rd-party-plugins#chest-command-gui]]
     * [[Scavenger|The-use-of-3rd-party-plugins#scavenger]]
     * [[Title Manager|The-use-of-3rd-party-plugins#title-manager]]
+    * [[Download|The-use-of-3rd-party-plugins#download]]
 * FAQ
   * [[Multiple use of islands]]
 * Development / Contributing
