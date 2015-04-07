@@ -61,7 +61,13 @@ All default ranks above the uSkyblock line are from my own server, adjust them t
 Click [here](http://debocraft.x10.mx/skyblock/downloads/uskyblock_extras.rar) for the download.<br>
 This file has been updated on 07-04-2015.<br>
 Change Log:
-* Chest Command GUI, yml's updated to support spigot 1.8.x.
+* Chest Command GUI
+  * yml's updated to support spigot 1.8.x items.
+  * Missing items added.
+  * Some text changed.
+  * Internal links fixed
   * Deleted "main-menu.yml" as this is not needed for USB use.
-* Scavenger, no changes.
-* TitleManager, no changes.
+* Scavenger
+  * no changes.
+* TitleManager
+  * no changes.
