@@ -1,3 +1,5 @@
+![uSkyblock-Revived](http://i.imgur.com/ayEiaCi.jpg|uSkyblock-revived)
+
 uSkyBlock supports custom-islands by world-edit (or mcedit) schematics.
 
 Rules:
