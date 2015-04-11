@@ -1,4 +1,5 @@
-![uSkyblock-Revived](http://i.imgur.com/K1wbt4C.jpg|uSkyblock-revived)
+![uSkyblock-Revived](http://i.imgur.com/ayEiaCi.jpg|uSkyblock-revived)
+
 
 ### Welcome to uSkyBlock-Revived
 
