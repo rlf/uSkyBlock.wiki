@@ -1,3 +1,5 @@
+![uSkyblock-Revived](http://i.imgur.com/ayEiaCi.jpg|uSkyblock-revived)
+
 The `levelConfig.yml` file holds the heart of uSkyBlock, the *scores of each block-type*.
 
 It's a very simple config file, just 4 sections and a version number.
