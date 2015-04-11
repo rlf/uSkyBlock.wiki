@@ -1,3 +1,5 @@
+![uSkyblock-Revived](http://i.imgur.com/ayEiaCi.jpg|uSkyblock-revived)
+
 Configuration is divided into multiple files, below is out-lined the most basic usage of each.
 
 ## [[config.yml]]
