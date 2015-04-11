@@ -1,3 +1,5 @@
+![uSkyblock-Revived](http://i.imgur.com/ayEiaCi.jpg|uSkyblock-revived)
+
 The `config.yml` file holds all the basic configuration of the uSkyBlock plugin.
 
 This is the default config.yml.<br>
