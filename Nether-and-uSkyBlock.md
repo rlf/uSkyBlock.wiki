@@ -1,4 +1,4 @@
-![uSkyblock-Revived](http://i.imgur.com/K1wbt4C.jpg|uSkyblock-revived)
+![uSkyblock-Revived](http://i.imgur.com/ayEiaCi.jpg|uSkyblock-revived)
 
 ###Setting up the Nether-World.
 
