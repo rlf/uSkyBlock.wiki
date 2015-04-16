@@ -20,6 +20,6 @@
   * [[Compiling]]
   * [[uSkyBlock API|uSkyBlock-API]]
   * [[Release Management]]
-* [[Test]]
+* Test
   * [[Test Cases]]
   * [[Release Verification]]
