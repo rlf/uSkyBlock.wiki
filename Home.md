@@ -43,7 +43,7 @@ Just place the .jar in your plugins directory and (re)start the server. The skyb
 Required for 1.8 server:
 * craftbukkit 1.8
 * Spigot 1.8
-* uSkyblock v2.2-HF9b
+* uSkyblock v2.3-XX
 
 Required dependencies are:
 * WorldEdit v6.xx (get it [here](http://dev.bukkit.org/bukkit-plugins/worldedit/files/60-world-edit-6-0/))
@@ -60,7 +60,7 @@ Soft dependencies are:
 Required for 1.7.9/10 server:
 * craftbukkit 1.7.9/10
 * Spigot 1.7.9/10
-* uSkyblock v2.2-HF9b
+* uSkyblock v2.3-XX
 
 Required dependencies are:
 * WorldEdit v6.xx (get it [here](http://dev.bukkit.org/bukkit-plugins/worldedit/files/60-world-edit-6-0/))
