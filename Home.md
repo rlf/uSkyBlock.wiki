@@ -72,6 +72,7 @@ or
 * WorldEdit v5.6.3 (get it [here](http://dev.bukkit.org/bukkit-plugins/worldedit/files/58-world-edit-5-6-3-for-bukkit-1-7-10/))
 * WorldGuard v5.9 (get it [here](http://dev.bukkit.org/bukkit-plugins/worldguard/files/40-world-guard-5-9/))
 * Vault v1.4.1 (get it [here](http://dev.bukkit.org/bukkit-plugins/vault/files/47-vault-1-4-1/))
+* (We don't recommended to use anymore)
 
 Do not mix WorldEdit and WorldGuard version v5 or v6.
 
