@@ -4,5 +4,30 @@ This tool helps us to keep track of strings within the source-code, and extracts
 
 # Translating to another language
 
-* Copy the keys.pot file, and rename it to `<language-code>.po` (i.e. `nl.po` for Dutch).
-** 
+* Copy the keys.pot file, and rename it to `<language-code>.po`
+  * The language-code is the ISO-639-1 code (http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)
+* Open the newly created .po file in a text-editor or a po-editor
+* Edit the headers, to reflect the language and other state of the translation
+```
+msgid ""
+msgstr ""
+"Project-Id-Version: v2.3-HF3\n"
+"Report-Msgid-Bugs-To: https://github.com/rlf/uSkyBlock/issues\n"
+"POT-Creation-Date: 2015-04-17 08:45+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: Mikey Mouse <Mikey.Mouse@Disney.Com>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+```
+Of special concern is the `Language:` and the `Report-Msgid-Bugs-To:`.
+
+Now you can use your favourite po-editor to translate all the `msgstr` entries in the .po file.
+
+*Note:* Never touch or translate the `msgid`s.
+
+Once the .po file has been translated, create a pull-request to get it added to the official-release.
+
+Next time the plugin is build on Travis-CI (released), the new language will be available.
