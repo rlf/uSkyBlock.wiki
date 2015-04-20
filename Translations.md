@@ -6,7 +6,7 @@ This tool helps us to keep track of strings within the source-code, and extracts
 
 * Copy the keys.pot file, and rename it to `<language-code>.po`
   * The latest `keys.pot` can always be found in [src/main/po/keys.pot](https://github.com/rlf/uSkyBlock/blob/master/src/main/po/keys.pot)
-  * The language-code is the ISO-639-1 code (http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)
+  * The language-code is the [ISO-639-1](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) code.
 * Open the newly created .po file in a text-editor or a po-editor
 * Edit the headers, to reflect the language and other state of the translation
 ```
