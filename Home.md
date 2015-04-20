@@ -46,8 +46,7 @@ The challenge GUI has now pages to add more custom challenges.
 Just place the .jar in your plugins directory and (re)start the server. The skyblock world, config, and all other files are automatically generated.
  
 Required for 1.8 server:
-* craftbukkit 1.8
-* Spigot 1.8
+* craftbukkit 1.8 or Spigot 1.8
 * uSkyblock v2.3-XX
 
 Required dependencies are:
@@ -63,8 +62,7 @@ Soft dependencies are:
 ***
 
 Required for 1.7.9/10 server:
-* craftbukkit 1.7.9/10
-* Spigot 1.7.9/10
+* craftbukkit 1.7.9/10 or Spigot 1.7.9/10
 * uSkyblock v2.3-XX
 
 Required dependencies are:
