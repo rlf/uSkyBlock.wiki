@@ -17,9 +17,9 @@
 * FAQ
   * [[Multiple use of islands]]
 * Development / Contributing
-  * [[Compiling]]
   * [[uSkyBlock API|uSkyBlock-API]]
   * [[Translations]]
+  * [[Building]]
   * [[Release Management]]
 * Test
   * [[Test Cases]]
