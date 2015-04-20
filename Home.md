@@ -31,8 +31,13 @@ In Talabrek's version there were a lot of questions about the Chest and Ender_Ch
 
 ### What's new
 
-* We have updated to CraftBukkit/Spigot 1.8 (We re-introduced a 1.7.9/10 version on many request). 
-* The old default protection has been deleted and WorldGuard has been made the main protection. With WorldGuard we could set some default flag to insure a better protection.
+* We have updated to CraftBukkit/Spigot 1.8.<br>
+Servers running CraftBukkit/Spigot 1.7.XX.  are still supported (only with the use of Vault v1.4.1), but there is limited help for it.
+* The old default protection has been deleted and WorldGuard has been made the main protection.<br>
+With WorldGuard we could set some default flag to insure a better protection.
+* Added more challenges and custom challenges are now better supported.<br>
+The challenge GUI has now pages to add more custom challenges.
+* Island ranking system has now pages **/is top [number]**.
 * An overhaul how the island are created and restarted wich made it more robust.
 
 
@@ -67,16 +72,9 @@ Required dependencies are:
 * WorldGuard v6.xx (get it [here](http://dev.bukkit.org/bukkit-plugins/worldguard/files/45-world-guard-6-0-beta-5/))
 * Vault v1.4.1 (get it [here](http://dev.bukkit.org/bukkit-plugins/vault/files/47-vault-1-4-1/))
 
-or
 
-* WorldEdit v5.6.3 (get it [here](http://dev.bukkit.org/bukkit-plugins/worldedit/files/58-world-edit-5-6-3-for-bukkit-1-7-10/))
-* WorldGuard v5.9 (get it [here](http://dev.bukkit.org/bukkit-plugins/worldguard/files/40-world-guard-5-9/))
-* Vault v1.4.1 (get it [here](http://dev.bukkit.org/bukkit-plugins/vault/files/47-vault-1-4-1/))
-* (We don't recommended to use anymore)
-
-Do not mix WorldEdit and WorldGuard version v5 or v6.
-
-Soft dependencies are the same as the 1.8 version.
+Soft dependencies are the same as the 1.8 version.<br>
+The use of older WorldEdit or WorldGuard (v5) will not be supported by us but still work with uSkyblock.
 
 ### How to post an issue
 
@@ -101,6 +99,13 @@ The following plugins make use of our API:
 
 * [ScoreboeardStats](http://dev.bukkit.org/bukkit-plugins/scoreboardstats/) (update comming soon)
 * [LeaderHeads](http://www.spigotmc.org/resources/leaderheads.2079/) (Premium plugin on Spigot)
+
+The following plugins are to enhance the uSkyblock Experiance:
+
+* [Chest Command GUI](http://dev.bukkit.org/bukkit-plugins/chest-commands/)
+* [Scavenger](http://dev.bukkit.org/bukkit-plugins/scavenger/)
+* [TitleManager](http://dev.bukkit.org/bukkit-plugins/titlemanager/)
+
 
 ### Metrics
 
