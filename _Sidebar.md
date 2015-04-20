@@ -19,6 +19,7 @@
 * Development / Contributing
   * [[Compiling]]
   * [[uSkyBlock API|uSkyBlock-API]]
+  * [[Translations]]
   * [[Release Management]]
 * Test
   * [[Test Cases]]
