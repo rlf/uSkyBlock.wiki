@@ -26,7 +26,8 @@ msgstr ""
 Of special concern is the `Language:` and the `Report-Msgid-Bugs-To:`.
 
 Now you can use your favourite po-editor to translate all the `msgstr` entries in the .po file.
-Good Suggestions:
+
+_Good Suggestions:_
 * [Loco](https://localise.biz/free/poeditor) - Free online po-editor
 * [POEdit](http://poedit.net/) - Windows/Mac/Linux client
 * [Gted](http://www.gted.org/) - Eclipse Plugin
