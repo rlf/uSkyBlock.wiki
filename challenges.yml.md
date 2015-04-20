@@ -16,7 +16,11 @@ The challenge GUI does now support paging.<br>
 To open the next page of challenges you can click on the (default) Gold or Diamond block to open page 2 (page forward).<br>
 The Dirt and Iron block will bring you back to the "main" menu (page backward). This "system" will work on any added page.<br>
 
-When adding challenges into the config, the config will automatic put them into pages and create the next page if needed. Each line in the GUI can have 1 rank  block (first page by default dirt, iron, gold and diamond) and maximal 8 challenges (more per rank will not show and can only be completed through chat command mentioned above).
+When adding challenges into the config, the config will automatic put them into pages and create the next page if needed. Each line in the GUI can have 1 rank  block (first page by default dirt, iron, gold and diamond) and maximal 8 challenges (more per rank will not show and can only be completed through chat command mentioned above).<br>
+
+You cannot use the same "rank" name twice as the challenges will not show in the GUI.<br>
+For example:<br>
+ If you want 12 challenges under an easy rank you will need to devide them in "rank" name "easy" with (max) 8 challenges and "rank" name "easy-1" with 4 challenges (both 6 can do to ofcourse).
 
 # Challenges
 Challenges define a contract, between what items are required, how they are required and what *rewards* are rewarded upon completion.
