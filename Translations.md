@@ -28,6 +28,10 @@ Now you can use your favourite po-editor to translate all the `msgstr` entries i
 
 *Note:* Never touch or translate the `msgid`s.
 
-Once the .po file has been translated, create a pull-request to get it added to the official-release.
+Once the .po file has been translated, post the .po file back to uSkyBlock, by either:
+# create a pull-request to get it added to the official-release.
+# paste it to pastebin, and create an issue on GitHub linking to it
+# paste it to pastebin, and create a forum post on Spigot linking to it
+# create an issue on GitHub, and attach the .po file to it
 
-Next time the plugin is build on Travis-CI (released), the new language will be available.
+Once the .po file has been approved and merged to the uSkyBlock master, the translations will be available in the next release.
