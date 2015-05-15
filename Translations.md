@@ -1,3 +1,5 @@
+![uSkyblock-Revived](http://i.imgur.com/ayEiaCi.jpg|uSkyblock-revived)
+
 The uSkyBlock uses gettext for generating translations for different languages.
 
 This tool helps us to keep track of strings within the source-code, and extracts them for translation.
@@ -23,7 +25,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 ```
-Of special concern is the `Language:` and the `Report-Msgid-Bugs-To:`.
+Of special concern is the `Language:`.
 
 Now you can use your favourite po-editor to translate all the `msgstr` entries in the .po file.
 
@@ -35,9 +37,25 @@ Now you can use your favourite po-editor to translate all the `msgstr` entries i
 *Note:* Never touch or translate the `msgid`s.
 
 Once the .po file has been translated, post the .po file back to uSkyBlock, by either:
-* create a pull-request to get it added to the official-release.
-* paste it to pastebin, and create an issue on GitHub linking to it
-* paste it to pastebin, and create a forum post on Spigot linking to it
-* create an issue on GitHub, and attach the .po file to it
+* create a [pull-request](https://github.com/rlf/uSkyBlock/pulls) to get it added to the official-release.
+* paste it to [pastebin](http://pastebin.com/), and create an issue on [GitHub](https://github.com/rlf/uSkyBlock/issues) linking to it.
+* paste it to [pastebin](http://pastebin.com/), and create a forum post on [DevBukkit](http://dev.bukkit.org/bukkit-plugins/uskyblock/) linking to it.
+* paste it to [pastebin](http://pastebin.com/), and create a forum post on [Spigot](http://www.spigotmc.org/threads/uskyblock.38300/|Spigot) linking to it.
+* create an issue on [GitHub](https://github.com/rlf/uSkyBlock/issues), and attach the .po file to it.
 
 Once the .po file has been approved and merged to the uSkyBlock master, the translations will be available in the next release.
+
+**Disclaimer**
+
+We can not be held responsible for translations not made by us.
+If in any case a translation is not correct you can contact us and we will deal with the matter as soon we can.
+In case of an translation on purpose being rude or inappropriate we will remove the translation.
+
+**Translated so far:**
+
+* Danish by R4zorax
+* Dutch by Dutchy1001 (wip 35% done)
+* Portuguese (Brazil) by xCrushDown
+* Chinese (Simplified) by Miku_Snow
+*
+*
