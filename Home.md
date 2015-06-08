@@ -97,6 +97,7 @@ The following plugins make use of our API:
 
 * [ScoreboeardStats](http://dev.bukkit.org/bukkit-plugins/scoreboardstats/) (update comming soon)
 * [LeaderHeads](http://www.spigotmc.org/resources/leaderheads.2079/) (Premium plugin on Spigot)
+* [FeatherBoard](http://www.spigotmc.org/resources/featherboard.2691/) (Premium plugin on Spigot)
 
 The following plugins are to enhance the uSkyblock Experiance:
 
