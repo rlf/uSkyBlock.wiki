@@ -1,4 +1,4 @@
-Commands in uSkyBlock is divided into 3 main categories ´/is` the main island-menu, `/c` completion of challenges and `/usb` which controls access to most admin-commands.
+Commands in uSkyBlock is divided into 3 main categories `/is` the main island-menu, `/c` completion of challenges and `/usb` which controls access to most admin-commands.
 
 The first 2 will launch an inventory-based GUI, if invoked without arguments.
 
