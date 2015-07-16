@@ -10,9 +10,9 @@ Required for 1.8 server:
 * uSkyblock v2.3-HF3
 
 Required dependencies are:
-* WorldEdit v6.xx (get it [here](http://dev.bukkit.org/bukkit-plugins/worldedit/files/60-world-edit-6-0/))
-* WorldGuard v6.xx (get it [here](http://dev.bukkit.org/bukkit-plugins/worldguard/files/45-world-guard-6-0-beta-5/))
-* Vault v1.5.x (get it [here](http://dev.bukkit.org/bukkit-plugins/vault/files/49-vault-1-5-2/))
+* WorldEdit v6.xx (get it [here](http://dev.bukkit.org/bukkit-plugins/worldedit/files/61-world-edit-6-1-up-to-mc-1-8-7/))
+* WorldGuard v6.xx (get it [here](http://dev.bukkit.org/bukkit-plugins/worldguard/files/46-world-guard-6-1/))
+* Vault v1.5.x (get it [here](http://dev.bukkit.org/bukkit-plugins/vault/files/50-vault-1-5-3/))
 
 Soft dependencies are:
 * Multiverse-Core (get it [here](http://dev.bukkit.org/bukkit-plugins/multiverse-core/files/27-2-5-b691-beta/))
@@ -27,12 +27,6 @@ Required for 1.7.9/10 server:
 * uSkyblock v2.3-HF3
 
 Required dependencies are:
-* WorldEdit v6.xx (get it [here](http://dev.bukkit.org/bukkit-plugins/worldedit/files/61-world-edit-6-1-up-to-mc-1-8-7/))
-* WorldGuard v6.xx (get it [here](http://dev.bukkit.org/bukkit-plugins/worldguard/files/46-world-guard-6-1/))
-* Vault v1.4.1 (get it [here](http://dev.bukkit.org/bukkit-plugins/vault/files/47-vault-1-4-1/))
-
-or
-
 * WorldEdit v6.xx (get it [here](http://dev.bukkit.org/bukkit-plugins/worldedit/files/61-world-edit-6-1-up-to-mc-1-8-7/))
 * WorldGuard v6.xx (get it [here](http://dev.bukkit.org/bukkit-plugins/worldguard/files/46-world-guard-6-1/))
 * Vault v1.4.1 (get it [here](http://dev.bukkit.org/bukkit-plugins/vault/files/47-vault-1-4-1/))
