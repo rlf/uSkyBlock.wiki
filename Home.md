@@ -3,7 +3,7 @@
 
 ### Welcome to uSkyBlock-Revived
 
-After months of inactivitie were finaly back on track with updating uSkyblock. 
+After months of inactivity we're finaly back on track with updating uSkyblock. 
 Unfortunatelly this will mostly without the former developer Talabrek. 
 I would like to thank Talabrek for making this fantastic plugin and his blessing that we can continue this.
 
@@ -38,7 +38,7 @@ With WorldGuard we could set some default flag to insure a better protection.
 * Added more challenges and custom challenges are now better supported.<br>
 The challenge GUI has now pages to add more custom challenges.
 * Island ranking system has now pages **/is top [number]**.
-* An overhaul how the island are created and restarted wich made it more robust.
+* An overhaul how the island are created and restarted which made it more robust.
 
 
 ### Installation
@@ -46,7 +46,7 @@ The challenge GUI has now pages to add more custom challenges.
 Just place the .jar in your plugins directory and (re)start the server. The skyblock world, config, and all other files are automatically generated.
  
 Required for 1.8 server:
-* craftbukkit 1.8 or Spigot 1.8
+* Craftbukkit 1.8 or Spigot 1.8
 * uSkyblock v2.3-XX
 
 Required dependencies are:
@@ -55,8 +55,8 @@ Required dependencies are:
 * Vault v1.5.x (get it [here](http://dev.bukkit.org/bukkit-plugins/vault/files/50-vault-1-5-3/))
 
 Soft dependencies are:
-* Multiverse-Core (get it [here](http://dev.bukkit.org/bukkit-plugins/multiverse-core/files/27-2-5-b691-beta/))
-* Multiverse-NetherPortals (get it [here](http://dev.bukkit.org/bukkit-plugins/multiverse-netherportals/files/11-2-5-b675-beta/))
+* Multiverse-Core (get it [here](http://ci.onarandombox.com/job/Multiverse-Core/))
+* Multiverse-NetherPortals (get it [here](http://ci.onarandombox.com/job/Multiverse-NetherPortals/))
 * Chest Commands GUI (get it [here](http://dev.bukkit.org/bukkit-plugins/chest-commands/files/47-chest-commands-v3-0-8/))
 
 ***
@@ -86,9 +86,9 @@ To assess these issue's we need the following basic information to start with:
 * Vault
 
 Optional:
-* A log file from the server start till error is helpfull too.
+* A log file from the server start till error is helpful too.
 
-To make everybodies life easier we added the command **/usb version** (from version v2.2-HF1) which will give you all the info we need to start with.<br>
+To make everybody's life easier we added the command **/usb version** (from version v2.2-HF1) which will give you all the info we need to start with.<br>
 Please do not use the words **"I use/got the latest version"** as this aint telling us anything.
 
 ### 3rd Party Supported Plugins
@@ -100,7 +100,7 @@ The following plugins make use of our API:
 * [DeluxeChat](http://www.spigotmc.org/resources/deluxechat.1277/) (Premium plugin on Spigot)
 * [FeatherBoard](http://www.spigotmc.org/resources/featherboard.2691/) (Premium plugin on Spigot)
 
-The following plugins are to enhance the uSkyblock Experiance:
+The following plugins are to enhance the uSkyblock Experience:
 
 * [Chest Command GUI](http://dev.bukkit.org/bukkit-plugins/chest-commands/)
 * [Scavenger](http://dev.bukkit.org/bukkit-plugins/scavenger/)
