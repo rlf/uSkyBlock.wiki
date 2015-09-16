@@ -13,6 +13,7 @@ Rules:
 * Create an island following the above rules.
 * Use World-Edit to mark the island (`//wand` or what-ever suits you).
 * Copy the island using World-Edit (`//copy`)
+  * Note: The place you stand at the time of copy, will be the center of the island.
 * Save the copy as a schematic (`//schem save MyIsland`)
 
 Now World-Edit will have placed a schematic in your `/plugins/WorldEdit/schematics` folder.
