@@ -8,7 +8,7 @@ Example below:
 
 ```properties
 messages_da.properties
-Rank\:\ {0}=\u00a79Niveau\:\u00a79 {0} 
+Rank\:\ {0}=\u00a79Niveau\:\u00a7c {0} 
 ```
 **Note:** The formatting character § must be typed as unicode-code `\u00a7`, also note, that any spaces in the key, have to be escaped using `\`.
 
