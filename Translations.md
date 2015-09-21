@@ -30,8 +30,8 @@ Of special concern is the `Language:`.
 Now you can use your favourite po-editor to translate all the `msgstr` entries in the .po file.
 
 **Good Suggestions:**
-* [Loco](https://localise.biz/free/poeditor) - Free online po-editor
 * [POEdit](http://poedit.net/) - Windows/Mac/Linux client
+* [Loco](https://localise.biz/free/poeditor) - Free online po-editor
 * [Gted](http://www.gted.org/) - Eclipse Plugin
 
 *Note:* Never touch or translate the `msgid`s.
