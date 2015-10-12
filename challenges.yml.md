@@ -24,6 +24,11 @@ You can, from version uskyblock v2.4.7, add more then 8 challenges per rank. Whe
 # Challenges
 Challenges define a contract, between what items are required, how they are required and what *rewards* are rewarded upon completion.
 
+Challenges are customized skyblock goals that a player can complete on his island for a reward.<br>
+To be able to use the challenges your players need the _**usb.island.challenges**_ permission.<br>
+Access the challenges by using **/challenge** or **/c**. See information about a challenge by using **/challenge [challengename]**.<br>
+Attempt to complete a challenge by using **/challenge complete [challengename]** or **/c c [challengename]** for short.
+
 
 This is the default challenges.yml.<br>
 When updating the uSkyblock plugin it will merge with the current challenges.yml but it will loose the explanations, meaning all the text starting with the # will be gone then. 
