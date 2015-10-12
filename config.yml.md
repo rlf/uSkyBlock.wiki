@@ -5,7 +5,6 @@ The `config.yml` file holds all the basic configuration of the uSkyBlock plugin.
 This is the default config.yml.<br>
 When updating the uSkyblock plugin it will merge with the current config.yml but it will loose the explanations, meaning all the text starting with the # will be gone then. 
 ```
-
 # Merge from between jar-file v31 and existing config v30
 # The language used in the plugin (en is default).
 language: en
@@ -283,5 +282,4 @@ force-replace:
       invite-timeout: 100
     island:
       islandTeleportDelay: 5
-
 ```
