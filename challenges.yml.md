@@ -13,14 +13,13 @@ A Rank can have some requirements (`requires`) to under which circumstances it b
 # About the Challenge GUI
 
 The challenge GUI does now support paging.<br>
-To open the next page of challenges you can click on the (default) Gold or Diamond block to open page 2 (page forward).<br>
-The Dirt and Iron block will bring you back to the "main" menu (page backward). This "system" will work on any added page.<br>
+To goto the next page, with the default setup, you can click on the "rank" blocks.<br>
+The top 3 are going back a page, the bottom 3 are going forward a page.
 
-When adding challenges into the config, the config will automatic put them into pages and create the next page if needed. Each line in the GUI can have 1 rank  block (first page by default dirt, iron, gold and diamond) and maximal 8 challenges (more per rank will not show and can only be completed through chat command mentioned above).<br>
+When adding challenges into the config, the config will automatic put them into pages and create the next page if needed.<br>
+You cannot use the same "rank" name twice as the challenges will not show in the GUI.
 
-You cannot use the same "rank" name twice as the challenges will not show in the GUI.<br>
-For example:<br>
- If you want 12 challenges under an easy rank you will need to devide them in "rank" name "easy" with (max) 8 challenges and "rank" name "easy-1" with 4 challenges (both 6 can do to ofcourse).
+You can, from version uskyblock v2.4.7, add more then 8 challenges per rank. When using more then 8, it will continue on the next line except using the first slot. All other challenges will then move down accordingly or to the next page.
 
 # Challenges
 Challenges define a contract, between what items are required, how they are required and what *rewards* are rewarded upon completion.
@@ -67,6 +66,8 @@ enableEconomyPlugin: true
 resetChallengesOnCreate: true
 
 # Material to show for locked challenges (i.e. STAINED_GLASS_PANE:14 for a red glass-pane, or 160:14)
+#This setting will allow you to have a custom item on show when a challenge isn't complete (for all challenges).
+#Giving this node to an individual challenge will only show (overwrite) the given item on that challenge. 
 #lockedDisplayItem: STAINED_GLASS_PANE:14
 
 ranks:
@@ -88,6 +89,9 @@ ranks:
         resetInHours: 20
         # [itemid] The itemid of the item to be displayed in the challenge menu for complete challenges.
         displayItem: 4
+        #This setting will allow you to have a custom item on show when a challenge isn't complete (for this challenge only).
+        #This node will override the global displayItemForLocked. 
+        lockedDisplayItem: STAINED_GLASS_PANE:14 # Added here only as example
         # [true/false] Take required items on completing a challenge.
         takeItems: true
         reward:
