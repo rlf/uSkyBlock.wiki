@@ -5,16 +5,15 @@ The `config.yml` file holds all the basic configuration of the uSkyBlock plugin.
 This is the default config.yml.<br>
 When updating the uSkyblock plugin it will merge with the current config.yml but it will loose the explanations, meaning all the text starting with the # will be gone then. 
 ```
+
+# Merge from between jar-file v31 and existing config v30
+# The language used in the plugin (en is default).
+language: en
 options:
   general:
+
     # [integer] The max number of players allowed in a single party. (including the leader)
     maxPartySize: 4
-
-    # [string] The name of the skyblock world, will be automatically generated if it doesn't exist.
-    worldName: skyworld
-
-    # [integer] Area around 0,0 where islands will not be created to protect spawn.
-    spawnSize: 150
 
     # [integer] The time in seconds before a player can use the /island info command again. (note: cooldowns are reset when the plugin is reloaded)
     cooldownInfo: 20
@@ -29,44 +28,38 @@ options:
     # This is used when events are triggered heavily - i.e. item-pickup-prevention, damage-prevention etc.
     maxSpam: 2000
 
+    # [string] The name of the skyblock world, will be automatically generated if it doesn't exist.
+    worldName: skyworld
+
+    # [integer] Area around 0,0 where islands will not be created to protect spawn.
+    spawnSize: 160
   island:
+
+    # [integer] The y-coordinate (height) where islands are spawned.
+    height: 150
+
+    # [integer] The number of blocks between islands.
+    distance: 128
+
+    # [integer] The size of the protective region for each island. Can't be higher than 'distance'
+    protectionRange: 123
+
     # [filename] The schematic to use for island generation.
     # Put your schematic in the 'uSkyBlock/schematics' folder, you don't need to add the '.schematic' part below.
     schematicName: yourschematicname
 
-    # [integer] The number of blocks between islands.
-    distance: 110
-
     # [true/false] If true, remove all hostile mobs when a player teleports back to their island.
     removeCreaturesByTeleport: false
-
-    # [integer] The y-coordinate (height) where islands are spawned.
-    height: 150
 
     # [item list] The list of items to place in the chest when a player starts a new island. ITEM_ID:HOW_MANY.
     # default is 2 ice, 1 watermelon, 1 cactus, 1 lava bucket, 1 red & brown mushroom, 1 pumpkin seed, 1 sugar cane, 1 sign.
     chestItems: 79:2 360:1 81:1 327:1 40:1 39:1 361:1 338:1 323:1
 
     # [true/false] If true, add extra items to a chest when a player starts a new island. (for donors and special players)
-    addExtraItems: true
-
-    # [permission] The name of the permissions to check if extra items are added to the chest, you can change these or add more
-    # Only checked if 'addExtraItems' is set to true.
-    # [permission:item list] The list of extra items to add to the chest, will only be added if the player has the permission. ITEM_ID:HOW_MANY
-    # When granting the permission, prefix it with "usb." so the full permission to add would be usb.smallbonus
-    extraPermissions:
-      smallbonus: '4:16 320:5'
-      mediumbonus: '50:16 327:1'
-      largebonus: '3:5 12:5'
-      giantbonus: '2:1 110:1'
-      extremebonus: '352:8 263:4'
-      donorbonus: '261:1 262:32 272:1'
-
-    # [integer] The size of the protective region for each island. Can't be higher than 'distance'
-    protectionRange: 105
+    addExtraItems: false
 
     # [integer] The delay in seconds before teleporting to an island. Affects /is home, /is warp, /is spawn
-    islandTeleportDelay: 5
+    islandTeleportDelay: 2
 
     # Allow PvP on the island
     allowPvP: deny
@@ -90,43 +83,49 @@ options:
 
     # [integer] The time in minutes for refreshing/recalculating the score for players on their island
     # set to 0 to disabled
-    autoRefreshScore: 0
+    autoRefreshScore: 15
 
     # [true/false] Whether or not to include island-members on the top-ten scoreboard
     topTenShowMembers: true
 
-  # Extra menus shown in the main-menu - here we have some donor-menus using chestcommands.
-  # Any empty slot can be filled using this format.
-  extra-menus:
-    # [integer 0-17] The slot your new menu will appear in.
-    7:
-      # [String] The title of your menu.
-      title: '§a§lBuy Perks'
-      # [String] The item to be displayed. Note, this must be an item not used elsewhere in the menu.
-      displayItem: CHEST
-      # [string] List of commands to run when player clicks your menu.
-      commands:
-       - 'chestcommands open perks'
-      # [string] Description of what your menu does.
-      lore:
-       - '§fVisit the perk shop to buy'
-       - '§fspecial abilities for your'
-       - '§fisland and character, as well'
-       - '§fas titles and more.'
-       - '§e§lClick here to open the shop!'
-    16:
-      title: '§a§lBuy Donor Perks'
-      displayItem: ENDER_CHEST
-      commands:
-       - '[group.donor]chestcommands open donor'
-       - '[!group.donor]donate'
-      lore:
-       - '§fThis special perk shop is'
-       - '§fonly available to donors!'
-       - '[group.donor]§e§lClick here to open the shop!'
-       - '[!group.donor]§a§7Click here to become a donor!'
+    # [true/false] Whether or not to try and fix flat-land issues when players join the server
+    # Note: will make the PlayerJoin event take longer.
+    fixFlatland: false
 
+    # The format used in /islandtalk chat messages
+    chat-format: '&9SKY &r{DISPLAYNAME} &f>&d {MESSAGE}'
+
+    # How many entries to remember in the island-log
+    log-size: 10
+
+    # Limits the spawning
+    spawn-limits:
+
+      # [true/false] if true, the limits below will limit spawning
+      enabled: true
+
+      # how many animals can be spawned within an island
+      animals: 65
+
+      # how many monsters can be spawned on an island
+      monsters: 10
+
+      # how many villagers can be spawned on an island
+      villagers: 16
+
+    # [permission] The name of the permissions to check if extra items are added to the chest, you can change these or add more
+    # Only checked if 'addExtraItems' is set to true.
+    # [permission:item list] The list of extra items to add to the chest, will only be added if the player has the permission. ITEM_ID:HOW_MANY
+    # When granting the permission, prefix it with "usb." so the full permission to add would be usb.smallbonus
+    extraPermissions: []
+#      smallbonus: 4:16 320:5
+#      mediumbonus: 50:16 327:1
+#      largebonus: 3:5 12:5
+#      giantbonus: 2:1 110:1
+#      extremebonus: 352:8 263:4
+#      donorbonus: 261:1 262:32 272:1
   extras:
+
     # [true/false] If true, return players that don't have an island (this includes players removed from a party while offline), to the server spawn when they login.
     # NOTE: Requires EssentialsSpawn or another plugin with the "/spawn" command
     sendToSpawn: false
@@ -137,51 +136,152 @@ options:
 
   # Contains flags for enabling PROTECTION of various mechanics.
   protection:
+
     # Whether or not, items dropped on the ground should be limited to party-members.
     item-drops: true
+
     # If true, only creepers targeting party-members will explode
     creepers: true
     visitors:
+
       # Protect visitors from trampling your crop
       trampling: true
+
       # Protect against visitors attacked animals
       kill-animals: true
+
       # Protect against visitors attacking monsters
       kill-monsters: true
+
       # Protect from shearing
       shearing: true
+
       # Protect from villager-trading
       villager-trading: true
+
       # Whether or not visitors are protected from fall damage
       fall: true
-      # Whether or not visiotrs are protected from fire damage (incl. lava)
+
+      # Whether or not visitors are protected from fire damage (incl. lava)
       fire-damage: true
+
       # Whether or not visitors should be allowed to drop items
       item-drops: true
+
+      # Warns online members when a player visits the island.
+      warn-on-warp: true
+
+      # Whether or not to actively block banned players from entering an island (by walking/flying).
+      block-banned-entry: true
   party:
+
     # The number of ticks before an invite timeouts (20 ticks per sec.)
     invite-timeout: 600
 
+    # The format used in /partytalk chat messages
+    chat-format: '&9PARTY &r{DISPLAYNAME} &f>&b {MESSAGE}'
+    leave:
+
+      # [true/false] Whether to require confirmation (i.e. repeating the command twice).
+      confirmation: true
+
   # This section provide some performance tweaking configs
   advanced:
+
     # If true, display-name is looked up (might be performance intensive).
-    useDisplayNames: false
+    useDisplayNames: true
 
     # [number] The threshold for purging islands.
     # any island with a level above this, is spared.
-    purgeLevel: 10
+    purgeLevel: 5
+
+    # [seconds] The number of seconds for confirming a command by
+    # re-executing it (/is leave, /is restart).
+    confirmTimeout: 10
 
   # Section about restarting your island (or accepting an invite).
   restart:
+
     # Clears the player's inventory on island create/restart
     clearInventory: true
+
     # Clears the player's armor on island create/restart
     clearArmor: true
+
     # Clears the player's enderchest on island create/restart
     clearEnderChest: true
 
+    # [ticks] The number of ticks to wait, before porting the player back
+    # on /is restart or /is create (default: 40)
+    teleportDelay: 20
+
+    # [true/false] Whether or not the player should be auto teleported to the island when it's ready
+    teleportWhenReady: true
+
+    # [true/false] Whether to require confirmation (i.e. repeating the command twice).
+    confirmation: true
+
+# This section allows donors to get specific perks
+###VVV This is an example used on our public test server VVV###
+donor-perks:
+  usb:
+     perk:
+       hunger1:
+         hungerReduction: 0.25
+       hunger2:
+         hungerReduction: 0.5
+       hunger3:
+         hungerReduction: 0.75
+       hunger4:
+         hungerReduction: 1
+       party5:
+         maxPartySize: 5
+       party6:
+         maxPartySize: 6
+       party7:
+         maxPartySize: 7
+       party8:
+         maxPartySize: 8
+###^^^ This is an example used on our public test server ^^^###
+#    donor:
+#      example:
+#        # permission: usb.donor.example will give the below extra items
+#        maxPartySize: 5
+#        schematics: [LargeIsland]
+#        animals: 60
+#        monsters: 100
+#        villagers: 24
+#        rewardBonus: 0.5
+#        hungerReduction: 0.5
+
+asyncworldedit:
+
+  # Supports disabling the detection of AWE
+  enabled: true
+
+  # Show progress to the user every 5 seconds
+  progressEveryMs: 5000
+
+  # Or 20pct (what-ever comes first)
+  progressEveryPct: 20
+  watchDog:
+
+    # The maximum time to wait for AWE paste to complete (2m, 3m20s, etc.)
+    timeout: 5m
+
+    # The number of ms between each heartbeat
+    heartBeatMs: 2000
+worldguard:
+  entry-message: true
+  exit-message: true
+
 # DO NOT TOUCH THE FIELDS BELOW
-version: 13
+version: 31
 force-replace:
-  options.party.invite-timeout: 100
+  options:
+    party:
+      invite-timeout: 100
+    island:
+      islandTeleportDelay: 5
+
 ```
