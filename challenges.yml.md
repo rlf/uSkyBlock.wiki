@@ -33,11 +33,14 @@ When updating the uSkyblock plugin it will merge with the current challenges.yml
 # [true/false] Enable the use of the challenges command.
 allowChallenges: true
 
+# [island/player] Whether challenges are tracked per player, or per island
+challengeSharing: player
+
 # [true/false] If true, first time challenge completions are broadcast to the whole server.
 broadcastCompletion: true
 
 # [text] The color/formatting of the broadcast text when showing first time completions.
-broadcastText: '§6'
+broadcastText: '&6'
 
 # [true/false] If true, challenges in higher level ranks require challenges in lower level ranks to be completed.
 requirePreviousRank: true
@@ -63,6 +66,9 @@ enableEconomyPlugin: true
 # [true/false] If false, challenges are not reset on island creation (or restart)
 resetChallengesOnCreate: true
 
+# Material to show for locked challenges (i.e. STAINED_GLASS_PANE:14 for a red glass-pane, or 160:14)
+#lockedDisplayItem: STAINED_GLASS_PANE:14
+
 ranks:
   Easy:
     displayItem: DIRT
@@ -83,7 +89,7 @@ ranks:
         # [itemid] The itemid of the item to be displayed in the challenge menu for complete challenges.
         displayItem: 4
         # [true/false] Take required items on completing a challenge.
-        takeitem: true
+        takeItems: true
         reward:
           # [text] Description of the reward. If omitted §4Unknown will be shown.
           text: '3 leather'
@@ -126,13 +132,13 @@ ranks:
         requiredItems: '260:2;+1'
         displayItem: 260
         reward:
-          text: '1 of each sapling, (2 dark oak)'
-          items: '6:0:1 6:1:1 6:2:1 6:3:1 6:4:1 6:5:2'
+          text: 'a collection of saplings'
+          items: '6:0:1 6:1:1 6:2:1 6:3:2 6:4:1 6:5:4'
           currency: 10
           xp: 30
         repeatReward:
-          text: '1 of each sapling, (2 dark oak)'
-          items: '6:0:1 6:1:1 6:2:1 6:3:1 6:4:1 6:5:2'
+          text: 'more saplings'
+          items: '6:0:1 6:1:1 6:2:1 6:3:2 6:4:1 6:5:4'
           currency: 2
           xp: 5
       wheatfarmer:
@@ -219,6 +225,7 @@ ranks:
         type: islandLevel
         requiredItems: '20'
         repeatable: false
+        displayItem: 98
         reward:
           items: '257:1 3:5'
           text: '1 iron pickaxe, 5 dirt'
@@ -323,6 +330,7 @@ ranks:
         description: 'Reach island level 100.'
         type: islandLevel
         requiredItems: '100'
+        displayItem: 45
         reward:
           items: '49:12'
           text: '12 obsidian'
@@ -332,6 +340,7 @@ ranks:
         description: 'Build a house with furnishings.'
         type: onIsland
         requiredItems: '26:1 58:1 20:1 64:1 61:1 47:1 50:1'
+        displayItem: 64
         reward:
           items: '84:1 2267:1 22:10'
           text: '1 jukebox, 1 disk and 10 lapis lazuli'
@@ -346,6 +355,7 @@ ranks:
         description: 'Build a nether portal on your island.'
         type: onIsland
         requiredItems: '49:10 90:1'
+        displayItem: 49
         reward:
           items: '276:1'
           text: '1 diamond sword'
@@ -442,6 +452,7 @@ ranks:
         description: 'Reach island level 250.'
         type: islandLevel
         requiredItems: '250'
+        displayItem: 112
         reward:
           items: '264:1 3:32 12:32'
           text: '1 diamond, 32 dirt, 32 sand'
@@ -572,13 +583,18 @@ ranks:
         description: 'Get an island level of 1000.'
         type: islandLevel
         requiredItems: '1000'
+        displayItem: 120
         reward:
           items: '264:1 120:12'
           text: '1 diamond & 1 end-portal'
           currency: 250
           xp: 250
+          commands:
+          # Regen for 10 seconds, then jump-boost for another 10
+           - 'op:effect {party} 10 10'
+           - '{d=200}op:effect {player} 8 10'
   Skylord:
-    displayItem: BEACON
+    displayItem: '120:7'
     requires:
       challenges:
       - expertbuilder
@@ -590,6 +606,7 @@ ranks:
         description: 'Build a very expensive beacon.'
         type: onIsland
         radius: 12
+        displayItem: 138
         requiredItems: '138:1 57:1 133:8 41:25 42:49'
         reward:
           items: '174:16 80:4'
@@ -627,7 +644,7 @@ ranks:
           currency: 50
           xp: 50
       torchbearer:
-        description: 'Create and place at least 15,000 torches on your island.'
+        description: 'Place at least 15,000 torches on your island.'
         type: onIsland
         radius: 52
         requiredItems: '50:15000'
@@ -660,6 +677,7 @@ ranks:
         description: 'Obtain a whole village.'
         type: onIsland
         radius: 32
+        displayItem: '383:120'
         requiredEntities:
         - 'Villager:{"Profession":"FARMER"}'
         - 'Villager:{"Profession":"LIBRARIAN"}'
@@ -672,6 +690,7 @@ ranks:
         description: 'Create a mega-farm'
         type: onIsland
         radius: 40
+        displayItem: '383:91'
         requiredEntities:
         - 'Cow:8'
         - 'Pig:8'
@@ -744,5 +763,5 @@ ranks:
           currency: 50
           xp: 50
 # DO NOT CHANGE!
-version: 8
+version: 13
 ```
