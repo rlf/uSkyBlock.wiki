@@ -53,9 +53,13 @@ In case of an translation on purpose being rude or inappropriate we will remove 
 
 **Translated so far:**
 
-* Danish by R4zorax
-* Dutch by Dutchy1001 (wip 35% done)
-* Portuguese (Brazil) by xCrushDown
-* Chinese (Simplified) by Miku_Snow
-*
+* Danish by R4zorax (94% done)
+* Dutch by Dutchy1001 (99.9% done)
+* Portuguese (Brazil) by _Rodrigo (85% done)
+* Russian by Egor (86% done)
+* French by TheWura (87% done)
+* Spanish by HeertzMC (94% done)
+* Pirate by R4zorax (99.9% done)
+* Chinese (Simplified) by Miku_Snow (wip 48% done)
+* German by Notker (wip 62% done)
 *
