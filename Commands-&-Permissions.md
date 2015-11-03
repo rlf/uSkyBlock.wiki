@@ -23,7 +23,7 @@ Displays current challenges, and supports completion of challenges.
 # Commands dumped with /usb doc
 
 Command                                            | Description                                     | Permission          
----------------------------------------------------+-------------------------------------------------+---------------------
+--------------------------------------------------- | ------------------------------------------------ | ---------------------
 /island|is                                         | general island command                          | usb.island.create   
 /is accept|reject                                  | accept/reject an invitation.                    | usb.party.join      
 /is ban|unban <player>                             | ban/unban a player from your island.            | usb.island.ban      
