@@ -21,7 +21,7 @@ If invoked with arguments (i.e. `/is ?`) the below screendump is shown.
 Displays current challenges, and supports completion of challenges.
 
 # Commands dumped with /usb doc
-
+```
 Command                                            | Description                                     | Permission          
 --------------------------------------------------- | ------------------------------------------------ | ---------------------
 /island|is                                         | general island command                          | usb.island.create   
@@ -105,3 +105,4 @@ Command                                            | Description                
 /usb wg load                                       | load the region chunks                          |                     
 /usb wg refresh                                    | refreshes the chunks around the player          |                     
 /usb wg unload                                     | load the region chunks                          |                     
+```
