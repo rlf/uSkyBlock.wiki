@@ -38,7 +38,7 @@ When updating the uSkyblock plugin it will merge with the current challenges.yml
 allowChallenges: true
 
 # [island/player] Whether challenges are tracked per player, or per island
-challengeSharing: player
+challengeSharing: island
 
 # [true/false] If true, first time challenge completions are broadcast to the whole server.
 broadcastCompletion: true
@@ -71,17 +71,17 @@ enableEconomyPlugin: true
 resetChallengesOnCreate: true
 
 # Material to show for locked challenges (i.e. STAINED_GLASS_PANE:14 for a red glass-pane, or 160:14)
-#This setting will allow you to have a custom item on show when a challenge isn't complete (for all challenges).
-#Giving this node to an individual challenge will only show (overwrite) the given item on that challenge. 
-#lockedDisplayItem: STAINED_GLASS_PANE:14
+lockedDisplayItem: STAINED_GLASS_PANE:14
 
 ranks:
   Easy:
+    name: '&aEasy Challenges'
     displayItem: DIRT
     resetInHours: 20
     challenges:
       #[text] The name of the challenge that shows up when you do /challenges. All challenge names should be lower case.
       cobblestonegenerator:
+        name: '&7Cobble Stone Generator'
         # [text] What the player sees when they do /challenges <challengename>
         description: 'Mine from a cobblestone generator.'
         # [onIsland/onPlayer/islandLevel] This tells whether the required blocks/items should be in the player's inventory or on their island
@@ -94,9 +94,6 @@ ranks:
         resetInHours: 20
         # [itemid] The itemid of the item to be displayed in the challenge menu for complete challenges.
         displayItem: 4
-        #This setting will allow you to have a custom item on show when a challenge isn't complete (for this challenge only).
-        #This node will override the global displayItemForLocked. 
-        lockedDisplayItem: STAINED_GLASS_PANE:14 # Added here only as example
         # [true/false] Take required items on completing a challenge.
         takeItems: true
         reward:
@@ -187,6 +184,7 @@ ranks:
         type: onPlayer
         requiredItems: '338:64;+4'
         displayItem: 338
+        tool: SUGAR_CANE_BLOCK
         reward:
           items: '3:5 82:15'
           text: '5 dirt, 15 clay'
@@ -204,6 +202,7 @@ ranks:
         type: onPlayer
         requiredItems: '360:128;+8'
         displayItem: 360
+        tool: MELON_BLOCK
         reward:
           items: '3:5'
           text: '5 dirt'
@@ -335,6 +334,17 @@ ranks:
           text: '2 redstone, 1 bucket'
           currency: 5
           xp: 15
+      homeowner:
+        description: 'Build a house with furnishings.'
+        type: onIsland
+        requiredItems: '26:1 58:1 20:1 64:1 61:1 47:1 50:1'
+        displayItem: 324
+        tool: 64
+        reward:
+          items: '84:1 2267:1 22:10'
+          text: '1 jukebox, 1 disk and 10 lapis lazuli'
+          currency: 100
+          xp: 100
       adeptbuilder:
         description: 'Reach island level 100.'
         type: islandLevel
@@ -345,20 +355,10 @@ ranks:
           text: '12 obsidian'
           currency: 75
           xp: 75
-      homeowner:
-        description: 'Build a house with furnishings.'
-        type: onIsland
-        requiredItems: '26:1 58:1 20:1 64:1 61:1 47:1 50:1'
-        displayItem: 64
-        reward:
-          items: '84:1 2267:1 22:10'
-          text: '1 jukebox, 1 disk and 10 lapis lazuli'
-          currency: 100
-          xp: 100
   Hard:
     displayItem: GOLD_BLOCK
     requires:
-      completedChallenges: 14
+      rankLeeway: 2
     challenges:
       netherportal:
         description: 'Build a nether portal on your island.'
@@ -385,18 +385,6 @@ ranks:
           text: '1 gold ingot, 1 blaze rod'
           currency: 25
           xp: 15
-      brickleveler:
-        description: 'Place 50 island levels worth of stone brick on your island.'
-        type: onIsland
-        radius: 35
-        requiredItems: '98:0:2500'
-        repeatable: false
-        displayItem: 98
-        reward:
-          items: '98:0:320'
-          text: '320 stone brick'
-          currency: 50
-          xp: 50
       slimefarmer:
         description: 'Collect slimeballs from slimes.'
         type: onPlayer
@@ -457,6 +445,17 @@ ranks:
           text: '64 rails, 1 iron, 1 tag, 5 emerald'
           currency: 25
           xp: 20
+      netherfortress:
+        description: 'Build a netherfortress.'
+        type: onIsland
+        radius: 50
+        requiredItems: '112:512 44:6:64 113:64 114:64'
+        displayItem: 113
+        reward:
+          items: '264:3 322:2'
+          text: 'some diamonds'
+          currency: 50
+          xp: 50
       expertbuilder:
         description: 'Reach island level 250.'
         type: islandLevel
@@ -772,5 +771,5 @@ ranks:
           currency: 50
           xp: 50
 # DO NOT CHANGE!
-version: 13
+version: 17
 ```
