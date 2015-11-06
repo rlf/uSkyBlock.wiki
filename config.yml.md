@@ -5,12 +5,10 @@ The `config.yml` file holds all the basic configuration of the uSkyBlock plugin.
 This is the default config.yml.<br>
 When updating the uSkyblock plugin it will merge with the current config.yml but it will loose the explanations, meaning all the text starting with the # will be gone then. 
 ```
-# Merge from between jar-file v31 and existing config v30
 # The language used in the plugin (en is default).
 language: en
 options:
   general:
-
     # [integer] The max number of players allowed in a single party. (including the leader)
     maxPartySize: 4
 
@@ -31,17 +29,19 @@ options:
     worldName: skyworld
 
     # [integer] Area around 0,0 where islands will not be created to protect spawn.
-    spawnSize: 160
-  island:
+    spawnSize: 150
 
+  island:
     # [integer] The y-coordinate (height) where islands are spawned.
     height: 150
 
     # [integer] The number of blocks between islands.
     distance: 128
 
+
     # [integer] The size of the protective region for each island. Can't be higher than 'distance'
-    protectionRange: 123
+    # and MUST be divisible by 32 if you intend to use nether.
+    protectionRange: 128
 
     # [filename] The schematic to use for island generation.
     # Put your schematic in the 'uSkyBlock/schematics' folder, you don't need to add the '.schematic' part below.
@@ -55,7 +55,7 @@ options:
     chestItems: 79:2 360:1 81:1 327:1 40:1 39:1 361:1 338:1 323:1
 
     # [true/false] If true, add extra items to a chest when a player starts a new island. (for donors and special players)
-    addExtraItems: false
+    addExtraItems: true
 
     # [integer] The delay in seconds before teleporting to an island. Affects /is home, /is warp, /is spawn
     islandTeleportDelay: 2
@@ -82,7 +82,7 @@ options:
 
     # [integer] The time in minutes for refreshing/recalculating the score for players on their island
     # set to 0 to disabled
-    autoRefreshScore: 15
+    autoRefreshScore: 5
 
     # [true/false] Whether or not to include island-members on the top-ten scoreboard
     topTenShowMembers: true
@@ -99,15 +99,14 @@ options:
 
     # Limits the spawning
     spawn-limits:
-
       # [true/false] if true, the limits below will limit spawning
       enabled: true
 
       # how many animals can be spawned within an island
-      animals: 65
+      animals: 48
 
       # how many monsters can be spawned on an island
-      monsters: 10
+      monsters: 50
 
       # how many villagers can be spawned on an island
       villagers: 16
@@ -116,15 +115,15 @@ options:
     # Only checked if 'addExtraItems' is set to true.
     # [permission:item list] The list of extra items to add to the chest, will only be added if the player has the permission. ITEM_ID:HOW_MANY
     # When granting the permission, prefix it with "usb." so the full permission to add would be usb.smallbonus
-    extraPermissions: []
-#      smallbonus: 4:16 320:5
-#      mediumbonus: 50:16 327:1
-#      largebonus: 3:5 12:5
-#      giantbonus: 2:1 110:1
-#      extremebonus: 352:8 263:4
-#      donorbonus: 261:1 262:32 272:1
-  extras:
+    extraPermissions:
+      smallbonus: '4:16 320:5'
+      mediumbonus: '50:16 327:1'
+      largebonus: '3:5 12:5'
+      giantbonus: '2:1 110:1'
+      extremebonus: '352:8 263:4'
+      donorbonus: '261:1 262:32 272:1'
 
+  extras:
     # [true/false] If true, return players that don't have an island (this includes players removed from a party while offline), to the server spawn when they login.
     # NOTE: Requires EssentialsSpawn or another plugin with the "/spawn" command
     sendToSpawn: false
@@ -141,8 +140,11 @@ options:
 
     # If true, only creepers targeting party-members will explode
     creepers: true
-    visitors:
 
+    # Whether or not the plugin will try to protect the player from accidentally extinguishing lava
+    protect-lava: true
+
+    visitors:
       # Protect visitors from trampling your crop
       trampling: true
 
@@ -172,27 +174,25 @@ options:
 
       # Whether or not to actively block banned players from entering an island (by walking/flying).
       block-banned-entry: true
-  party:
 
+      # Whether or not visitors can use portals (default: false)
+      use-portals: false
+
+  party:
     # The number of ticks before an invite timeouts (20 ticks per sec.)
     invite-timeout: 600
 
     # The format used in /partytalk chat messages
     chat-format: '&9PARTY &r{DISPLAYNAME} &f>&b {MESSAGE}'
-    leave:
-
-      # [true/false] Whether to require confirmation (i.e. repeating the command twice).
-      confirmation: true
 
   # This section provide some performance tweaking configs
   advanced:
-
     # If true, display-name is looked up (might be performance intensive).
-    useDisplayNames: true
+    useDisplayNames: false
 
     # [number] The threshold for purging islands.
     # any island with a level above this, is spared.
-    purgeLevel: 5
+    purgeLevel: 10
 
     # [seconds] The number of seconds for confirming a command by
     # re-executing it (/is leave, /is restart).
@@ -200,13 +200,10 @@ options:
 
   # Section about restarting your island (or accepting an invite).
   restart:
-
     # Clears the player's inventory on island create/restart
     clearInventory: true
-
     # Clears the player's armor on island create/restart
     clearArmor: true
-
     # Clears the player's enderchest on island create/restart
     clearEnderChest: true
 
@@ -217,31 +214,14 @@ options:
     # [true/false] Whether or not the player should be auto teleported to the island when it's ready
     teleportWhenReady: true
 
-    # [true/false] Whether to require confirmation (i.e. repeating the command twice).
-    confirmation: true
+    # list of commands to execute after island-creation
+    # i.e.
+    # - me Jumps with &ajoy
+    extra-commands: []
 
 # This section allows donors to get specific perks
-###VVV This is an example used on our public test server VVV###
-donor-perks:
-  usb:
-     perk:
-       hunger1:
-         hungerReduction: 0.25
-       hunger2:
-         hungerReduction: 0.5
-       hunger3:
-         hungerReduction: 0.75
-       hunger4:
-         hungerReduction: 1
-       party5:
-         maxPartySize: 5
-       party6:
-         maxPartySize: 6
-       party7:
-         maxPartySize: 7
-       party8:
-         maxPartySize: 8
-###^^^ This is an example used on our public test server ^^^###
+#donor-perks:
+#  usb:
 #    donor:
 #      example:
 #        # permission: usb.donor.example will give the below extra items
@@ -253,8 +233,14 @@ donor-perks:
 #        rewardBonus: 0.5
 #        hungerReduction: 0.5
 
-asyncworldedit:
+confirmation:
+  # [true/false] Whether to require confirmation (i.e. repeating the command twice).
+  is leave: true
 
+  # [true/false] Whether to require confirmation (i.e. repeating the command twice).
+  is restart: true
+
+asyncworldedit:
   # Supports disabling the detection of AWE
   enabled: true
 
@@ -263,23 +249,67 @@ asyncworldedit:
 
   # Or 20pct (what-ever comes first)
   progressEveryPct: 20
-  watchDog:
 
+  watchDog:
     # The maximum time to wait for AWE paste to complete (2m, 3m20s, etc.)
     timeout: 5m
-
     # The number of ms between each heartbeat
     heartBeatMs: 2000
+
 worldguard:
   entry-message: true
   exit-message: true
 
+
+nether:
+  enabled: false
+
+  # The distance to search for valid terra-form location.
+  terraform-distance: 7
+
+  activate-at:
+    level: 100
+
+  # The probability of forming blocks
+  terraform:
+    NETHERRACK:
+      - '{p=0.7}NETHERRACK'
+      - '{p=0.15}NETHERRACK'
+      - '{p=0.05}QUARTZ_ORE'
+      - '{p=0.05}SOUL_SAND'
+    QUARTZ_ORE:
+      - '{p=0.50}QUARTZ_ORE'
+      - '{p=0.10}QUARTZ_ORE'
+    SOUL_SAND:
+      - '{p=0.70}SOUL_SAND'
+      - '{p=0.10}SOUL_SAND'
+    GRAVEL:
+      - '{p=0.60}GRAVEL'
+      - '{p=0.10}GRAVEL'
+      - '{p=0.05}SOUL_SAND'
+    GLOWSTONE:
+      - '{p=0.85}GLOWSTONE'
+      - '{p=0.15}GLOWSTONE'
+
+  spawn-chances:
+    wither: 0.20
+    skeleton: 0.10
+    blaze: 0.20
+
+tool-menu:
+  enabled: true
+  tool: SAPLING
+  commands:
+    CHEST: 'island'
+    BEDROCK: 'island spawn'
+    WORKBENCH: 'challenges'
+
 # DO NOT TOUCH THE FIELDS BELOW
-version: 31
+version: 37
 force-replace:
-  options:
-    party:
-      invite-timeout: 100
-    island:
-      islandTeleportDelay: 5
+  options.party.invite-timeout: 100
+  options.island.islandTeleportDelay: 5
+move-nodes:
+  options.restart.confirmation: confirmation.is restart
+  options.party.leave.confirmation: confirmation.is leave
 ```
