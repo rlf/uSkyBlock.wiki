@@ -4,6 +4,7 @@
     * [[config.yml]]
     * [[challenges.yml]]
     * [[levelConfig.yml]]
+    * [[commands in config]]
   * [[Commands & Permissions]]
   * [[Usage]]
 * Advanced
