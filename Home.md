@@ -84,9 +84,10 @@ To assess these issue's we need the following basic information to start with:
 * WorldEdit version
 * WorldGuard version
 * Vault
+* Multiverse-Core
 
-Optional:
-* A log file from the server start till error is helpful too.
+Optional: The startup log
+* When posting log files we would recommend using [pastebin](http://pastebin.com/) (it's free) to keep the forums a bit clear from long posts.
 
 To make everybody's life easier we added the command **/usb version** (from version v2.2-HF1) which will give you all the info we need to start with.<br>
 Please do not use the words **"I use/got the latest version"** as this aint telling us anything.
