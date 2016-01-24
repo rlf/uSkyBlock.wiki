@@ -1,4 +1,4 @@
-#How do I get a SkyGrid feeling?
+#How do I get a SkyGrid gameplay?
 
 From v2.5.9 and onwards, we support custom chunk-generators for both the overworld `options.advanced.chunk-generator` and the nether `nether.chunk-generator`.
 
