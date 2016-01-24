@@ -16,7 +16,7 @@ You will need the following:
 1. Download and install UlimateSkyBlock >= v2.5.9
 1. Start server
 1. Shutdown server
-1. Edit the configuration files as described below
+1. Edit the configuration files as described below and place the schematics under `uSkyBlock/schematics`.
 1. Delete `skyworld` and `skyworld_nether` worlds (this is imperative to get the SkyGrid worlds generated!)
 1. Start the server
 
