@@ -1,11 +1,47 @@
-#How do I get a SkyGrid gameplay?
+# How do I get a SkyGrid gameplay?
 
-From v2.5.9 and onwards, we support custom chunk-generators for both the overworld `options.advanced.chunk-generator` and the nether `nether.chunk-generator`.
+If you want to try out SkyGrid gameplay using UltimateSkyBlock, this is doable from v2.5.9 and onwards.
 
-This allows server-owners to configure Ultimate SkyBlock to work as a SkyGrid plugin - keeping all the nice UI, challenges, party, chat, trust, homes, warps, protections controlled by uSkyBlock, but changing the play-style from a sky-block, to a sky-grid.
+# Installation Guide
 
-#How?
+## Before you begin
+You will need the following:
+1. The jar files for uSkyBlock and UltimateSkyGrid
+1. A minimal valid uSkyBlock schematic (1 chest + 1 spawn block), called `mini.schematic`
+1. A minimal/empty/portal schematic for uSkyBlock in nether, called `netherMini.schematic`
 
-First of all, you need to create 2 minimal schematics, one for the overworld, that has a chest, and one for the nether that is just empty.
+## Installing
+1. Download and install the UltimateSkyGrid plugin (https://github.com/rlf/UltimateSkyGrid/releases/tag/v0.2.1)
+1. Download and install UlimateSkyBlock >= v2.5.9
+1. Start server
+1. Shutdown server
+1. Edit the configuration files as described below
+1. Delete `skyworld` and `skyworld_nether` worlds (this is imperative to get the SkyGrid worlds generated!)
+1. Start the server
 
-This is the recommended changes needed to the config files.
+## Configuration of UltimateSkyGrid
+1. Set the `AllBlocksOneWorld` to `false`
+1. Optionally set the `World_Height` to something above `128` (will have a performance impact).
+
+## Configuration of uSkyBlock (`config.yml`)
+1. Locate `options.general` section
+  1. Set `spawnSize: 0`
+1. Locate `options.island` section
+  1. Set `height: 65`
+  1. Set `schematicName: mini`
+  1. Set `chestItems: ''` - No additional items to begin with (grid-playstyle)
+  1. Set `addExtraItems: false`
+  1. Set `useIslandLevel: false` - the `/is info|level|top` doesn't make sense in SkyGrid.
+1. Locate `options.advanced` section - IMPORTANT!
+  1. Set `chunk-generator: com.gmail.labuff.shane.UltimateSkyGrid.UltimateSkyGridGenerator`
+1. Locate `nether` section
+  1. Make sure `enabled: true` - we want the chunk-generator to be active
+  1. Set `schematicName: netherMini` - we don't want the full nether island
+  1. Set `terraform-enabled: false`  - we don't want terraforming in nether
+  1. Set `chunk-generator: com.gmail.labuff.shane.UltimateSkyGrid.UltimateSkyGridGenerator`
+  1. Set `spawn-chances.enabled: false` - No additional spawning on netherbricks
+
+Start the server again, and you should get a SkyGrid play-style controlled by uSkyBlock.
+
+## Further Configuration
+If you want to include entitites from Bukkit 1.8+, edit the UltimateSkyGrid configurations to include blockIds as you see fit.
