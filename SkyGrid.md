@@ -24,7 +24,8 @@ You will need the following:
 1. Set the `AllBlocksOneWorld` to `false`
 1. Optionally set the `World_Height` to something above `128` (will have a performance impact).
 
-## Configuration of uSkyBlock (`config.yml`)
+## Configuration of uSkyBlock
+1. Edit the `config.yml` file in an appropriate editor (Notepad++)
 1. Locate `options.general` section
   1. Set `spawnSize: 0`
 1. Locate `options.island` section
