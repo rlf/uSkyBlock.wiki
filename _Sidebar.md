@@ -18,6 +18,7 @@
   * [[Custom Messages]]
 * FAQ
   * [[Multiple use of islands]]
+  * [[SkyGrid]]
 * Development / Contributing
   * [[uSkyBlock API|uSkyBlock-API]]
   * [[Translations]]
