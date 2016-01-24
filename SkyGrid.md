@@ -8,7 +8,7 @@ If you want to try out SkyGrid gameplay using UltimateSkyBlock, this is doable f
 You will need the following:
 
 1. The jar files for uSkyBlock and UltimateSkyGrid
-1. A minimal valid uSkyBlock schematic (1 chest + 1 spawn block), called `(![mini.schematic](schematics/mini.schematic)`
+1. A minimal valid uSkyBlock schematic (1 chest + 1 spawn block), called `[mini.schematic](schematic/mini.schematic)`
 1. A minimal/empty/portal schematic for uSkyBlock in nether, called `netherMini.schematic`
 
 ## Installing
