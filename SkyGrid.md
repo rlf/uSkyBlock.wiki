@@ -35,12 +35,12 @@ You will need the following:
   1. Set `addExtraItems: false`
   1. Set `useIslandLevel: false` - the `/is info|level|top` doesn't make sense in SkyGrid.
 1. Locate `options.advanced` section - IMPORTANT!
-  1. Set `chunk-generator: com.gmail.labuff.shane.UltimateSkyGrid.UltimateSkyGridGenerator`
+  1. __Add__ (in one line) `chunk-generator: com.gmail.labuff.shane.UltimateSkyGrid.UltimateSkyGridGenerator`
 1. Locate `nether` section
   1. Make sure `enabled: true` - we want the chunk-generator to be active
   1. Set `schematicName: netherMini` - we don't want the full nether island
   1. Set `terraform-enabled: false`  - we don't want terraforming in nether
-  1. Set `chunk-generator: com.gmail.labuff.shane.UltimateSkyGrid.UltimateSkyGridGenerator`
+  1. __Add__ `chunk-generator: com.gmail.labuff.shane.UltimateSkyGrid.UltimateSkyGridGenerator`
   1. Set `spawn-chances.enabled: false` - No additional spawning on netherbricks
 
 Start the server again, and you should get a SkyGrid play-style controlled by uSkyBlock.
