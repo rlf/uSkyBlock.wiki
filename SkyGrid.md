@@ -47,3 +47,7 @@ Start the server again, and you should get a SkyGrid play-style controlled by uS
 
 ## Further Configuration
 If you want to include entitites from Bukkit 1.8+, edit the UltimateSkyGrid configurations to include blockIds as you see fit.
+
+## TroubleShooting
+__I get the wrong island??__
+Perhaps you are OPed, and have more than one schematic? The `schematicName` for the normal island will only come into play, if you do not have any of the specific schematic permission nodes for any of the other schematics (including the empty nether schematic, that is essentially an invalid overworld schematic).
