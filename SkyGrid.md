@@ -10,6 +10,7 @@ You will need the following:
 1. The jar files for uSkyBlock and UltimateSkyGrid
 1. A minimal valid uSkyBlock schematic (1 chest + 1 spawn block), called [mini.schematic](schematics/mini.schematic)
 1. A minimal/empty/portal schematic for uSkyBlock in nether, called [netherMini.schematic](schematics/netherMini.schematic)
+1. A spawn world different than the skyworld.
 
 ## Installing
 1. Download and install the UltimateSkyGrid plugin (https://github.com/rlf/UltimateSkyGrid/releases/tag/v0.2.1)
@@ -34,6 +35,8 @@ You will need the following:
   1. Set `chestItems: ''` - No additional items to begin with (grid-playstyle)
   1. Set `addExtraItems: false`
   1. Set `useIslandLevel: false` - the `/is info|level|top` doesn't make sense in SkyGrid.
+1. Locate `options.extras` section
+  1. Set `sendToSpawn: true` - So we can have islands form around spawn.
 1. Locate `options.advanced` section - IMPORTANT!
   1. __Add__ (in one line) `chunk-generator: com.gmail.labuff.shane.UltimateSkyGrid.UltimateSkyGridGenerator`
 1. Locate `nether` section
