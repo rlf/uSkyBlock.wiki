@@ -1,3 +1,5 @@
+# OBSOLETE SHOULD BE UPDATED TO REFLECT CHANGES IN i18n SUPPORT
+
 Since translations are done by volunteers, sometimes the language support will be missing certain translations.
 
 Or, perhaps you just want to change the wording of one of the texts.
