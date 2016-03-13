@@ -19,10 +19,9 @@ And in your dependency-section:
 
 ```xml
 <dependency>
-  <groupId>us.talabrek.ultimateskyblock</groupId>
-  <artifactId>uSkyBlock</artifactId>
-  <version>2.1.6</version>
-  <classifier>api</classifier>
+  <groupId>com.github.rlf</groupId>
+  <artifactId>uSkyBlock-API</artifactId>
+  <version>2.6.4</version>
 </dependency>
 ```
 If you are not using maven, grab the api-jar from the Releases, and put it in your classpath.
