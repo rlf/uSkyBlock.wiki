@@ -1,5 +1,7 @@
 ![uSkyblock-Revived](http://i.imgur.com/ayEiaCi.jpg|uSkyblock-revived)
 
+# This page is outdated and needs updating
+
 ###Setting up the Nether-World.
 
 For the setup with Multiverse you need also the [Multiverse-NetherPortals](http://dev.bukkit.org/bukkit-plugins/multiverse-netherportals) plugin
