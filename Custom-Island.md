@@ -18,7 +18,7 @@ Rules:
 
 Now World-Edit will have placed a schematic in your `/plugins/WorldEdit/schematics` folder.
 
-## Installing the Schematic in uSkyBlock
+## Installing a custom default Schematic in uSkyBlock
 
 * Copy the schematic to your `/plugins/uSkyBlock/schematics` folder.
 * Make sure to change the `config.yml` to name the schematic:
@@ -32,6 +32,38 @@ Now World-Edit will have placed a schematic in your `/plugins/WorldEdit/schemati
 * Reload config `/usb reload`
 
 Tada, now players should get your custom made schematic when they do `/is create`.
+
+## Adding multiple islands
+
+You can now add multiple island and choose one from a GUI. 
+```yml
+# List of selections for /is create and /is restart
+# the nodes under island-schemes must match the schematic-names from the schematics folder.
+island-schemes:
+  # name of the schematic
+  default:
+    # permission needed to use island
+    permission: usb.island.create
+    # small discription of the island
+    description: The default uSkyBlock island
+    # item to display in the GUI
+    displayItem: SAPLING
+    # optional, default true
+    enabled: true
+    # optional, must be listed in ascending order
+    index: 2
+    # optional extra's that can be given per island
+    extraItems: ''
+    maxPartySize: 4
+    animals: 48  # animal limit per island
+    monsters: 50  # monster limit per island
+    villagers: 16  # villager limit per island
+    golems: 5 # golem limit per island
+    rewardBonus: 0.5  # currency bonus per island
+    hungerReduction: 0.5  # hunger depletion per island
+    extraItems: '43:8'  # extra items per island per island
+```
+Copy for each island the default example and paste it back into the config. Rename "default" to your own custom name (without the _.schematic_). You can add up to 52 different custom island with for each island custom value's.
 
 ## Controlling access to custom-islands
 
