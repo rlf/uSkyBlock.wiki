@@ -5,7 +5,7 @@ uSkyBlock supports custom-islands by world-edit (or mcedit) schematics.
 Rules:
 * Schematic must be placed in `/plugins/uSkyBlock/schematics`
 * Schematic must contain
-  * 1 (and only ONE) BEDROCK
+  * 1 (and only ONE) BEDROCK (obsolete fron v2.6.0)
   * 1 (or more) Chests (the one closest to bedrock defines the spawn point).
     * The chest should be within 15 blocks of the bedrock
 
