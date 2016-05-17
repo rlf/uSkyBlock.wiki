@@ -29,6 +29,7 @@ Now World-Edit will have placed a schematic in your `/plugins/WorldEdit/schemati
         # you don't need to add the '.schematic' part below.
         schematicName: MyIsland
 ```
+* You need to add your custom island to the config as explained in the next section for "multiple islands".
 * Reload config `/usb reload`
 
 Tada, now players should get your custom made schematic when they do `/is create`.
