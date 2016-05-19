@@ -5,9 +5,9 @@ The following coding guidelines must be followed for any contributions to uSkyBl
 * Scopes: Always use curly-braces in `if-then-else` or similar constructs.
 * Curly-braces: Belong to the line of the keyword, not on a separate line. We want lines to carry meaning, a curly carries no meaning on it's own.
 * Naming: Use the Java-naming-conventions, not the C# ones, meaning
-** CAPITALS: Denote **constants** (`static final` or `enum`).
-** UpperCamelCase: Denote **classes** (never variables)
-** lowerCamelCase: Denote **variables**, **fields** or **methods**. All IDEs can distinguish between the three, and methods will always have paranthesis at the end.
+  * CAPITALS: Denote **constants** (`static final` or `enum`).
+  * UpperCamelCase: Denote **classes** (never variables)
+  * lowerCamelCase: Denote **variables**, **fields** or **methods**. All IDEs can distinguish between the three, and methods will always have paranthesis at the end.
 
 ### Examples
 ```java
