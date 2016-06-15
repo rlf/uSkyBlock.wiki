@@ -109,11 +109,11 @@ This file can be obtained with the command **/usb doc** (with OP or when having 
 This is the old system to check for commands and permissions. This still works for a quick lookup while ingame.<br>
 If invoked with arguments (i.e. `/is ?`) the below screendump is shown.
 
-**/is ?**
+For player commads use **/is ?**
 ![/is help](images/is_page1.png)
 ![/is help 2](images/is_page2.png)
 
-**/usb**
+For admin and moderator commands use **/usb**
 ![/usb](images/usb_page1.png)
 ![/usb ? 2](images/usb_page2.png)
 **Note:** _The permission-nodes are only shown to OPed users._
