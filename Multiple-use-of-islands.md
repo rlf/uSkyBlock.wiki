@@ -1,4 +1,4 @@
-![uSkyblock-Revived](http://i.imgur.com/ayEiaCi.jpg|uSkyblock-revived)
+![uSkyblock-Revived](http://i.imgur.com/JbSV18m.png)
 
 I got a question in github but it's best to be explained here so everyone can have the benefits of it.
 >
