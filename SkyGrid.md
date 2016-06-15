@@ -1,3 +1,5 @@
+![uSkyblock-Revived](http://i.imgur.com/JbSV18m.png)
+
 # How do I get a SkyGrid gameplay?
 
 If you want to try out SkyGrid gameplay using UltimateSkyBlock, this is doable from v2.5.9 and onwards.
