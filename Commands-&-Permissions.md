@@ -109,7 +109,7 @@ This file can be obtained with the command **/usb doc** (with OP or when having 
 This is the old system to check for commands and permissions. This still works for a quick lookup while ingame.<br>
 If invoked with arguments (i.e. `/is ?`) the below screendump is shown.
 
-For player commads use **/is ?**
+For player commands use **/is ?**
 ![/is help](images/is_page1.png)
 ![/is help 2](images/is_page2.png)
 
