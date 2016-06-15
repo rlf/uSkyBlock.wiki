@@ -193,9 +193,6 @@ ranks:
 #      # with a rankLeeway of 1, a player would only need to complete 3 to advance to the next rank.
 #      # A rankLeeway of 0 would require them all.
 #      rankLeeway: 8
-#      # [integer] The amount of challenges that has to be completed before this group will show in the Challenges GUI.
-#      # This can be random between any challenges group aslong the amount is made.
-#      completedChallenges: 14
 #      # [text] Challenges that has to be completed before this group will show in the Challenges GUI
 #      challenges:
 #      - a challenge name
@@ -277,7 +274,7 @@ ranks:
 ##          - console:
 #
 # DO NOT CHANGE!
-version: 18
+version: 19
 ```
 
 Link to the full challenges.yml can be found [here](https://github.com/rlf/uSkyBlock/blob/master/uSkyBlock-Core/src/main/resources/challenges.yml)
