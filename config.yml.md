@@ -3,7 +3,7 @@
 The `config.yml` file holds all the basic configuration of the uSkyBlock plugin.
 
 This is the default config.yml.<br>
-When updating the uSkyblock plugin it will merge with the current config.yml but it will loose the explanations, meaning all the text starting with the # will be gone then. 
+
 ```
 # The language used in the plugin (en is default).
 language: en
@@ -21,6 +21,9 @@ options:
     # [integer] The time in seconds before a player can use the /island biome command again.
     biomeChange: 180
 
+    # [string] The default biome assigned to new islands
+    defaultBiome: OCEAN
+
     # [integer] The number of milliseconds between the same notification is sent to the player.
     # This is used when events are triggered heavily - i.e. item-pickup-prevention, damage-prevention etc.
     maxSpam: 2000
@@ -29,7 +32,7 @@ options:
     worldName: skyworld
 
     # [integer] Area around 0,0 where islands will not be created to protect spawn.
-    spawnSize: 150
+    spawnSize: 64
 
   island:
     # [integer] The y-coordinate (height) where islands are spawned.
@@ -38,14 +41,13 @@ options:
     # [integer] The number of blocks between islands.
     distance: 128
 
-
     # [integer] The size of the protective region for each island. Can't be higher than 'distance'
     # and MUST be divisible by 32 if you intend to use nether.
     protectionRange: 128
 
     # [filename] The schematic to use for island generation.
     # Put your schematic in the 'uSkyBlock/schematics' folder, you don't need to add the '.schematic' part below.
-    schematicName: yourschematicname
+    schematicName: default
 
     # [true/false] If true, remove all hostile mobs when a player teleports back to their island.
     removeCreaturesByTeleport: false
@@ -66,10 +68,6 @@ options:
     #[true/false] Allow players to completely lock their islands so non-party members can't enter. (locking still requires permission usb.lock)
     allowIslandLock: true
 
-    # [true/false] Use old SkySMP style island generation. Set this to true if you want to use the old
-    # island style, or set to false if you want to use the new style island generation. Only affects new islands.
-    useOldIslands: false
-
     # [true/false] If true, use island levels/ranks (/island info) - may have a slight impact on performance
     # Set to false if you have performance issues
     useIslandLevel: true
@@ -82,7 +80,7 @@ options:
 
     # [integer] The time in minutes for refreshing/recalculating the score for players on their island
     # set to 0 to disabled
-    autoRefreshScore: 5
+    autoRefreshScore: 0
 
     # [true/false] Whether or not to include island-members on the top-ten scoreboard
     topTenShowMembers: true
@@ -110,6 +108,9 @@ options:
 
       # how many villagers can be spawned on an island
       villagers: 16
+
+      # how many snowmen and iron-golems can be spawned on an island
+      golems: 5
 
     # [permission] The name of the permissions to check if extra items are added to the chest, you can change these or add more
     # Only checked if 'addExtraItems' is set to true.
@@ -141,8 +142,14 @@ options:
     # If true, only creepers targeting party-members will explode
     creepers: true
 
+    # If true, Withers will be limited to harming island-members/island blocks.
+    withers: true
+
     # Whether or not the plugin will try to protect the player from accidentally extinguishing lava
     protect-lava: true
+
+    # Whether or not portalling to the nether roof should be blocked.
+    nether-roof: true
 
     visitors:
       # Protect visitors from trampling your crop
@@ -219,6 +226,38 @@ options:
     # - me Jumps with &ajoy
     extra-commands: []
 
+# List of selections for /is create and /is restart
+# the nodes under island-schemes must match the schematic-names from the schematics folder.
+island-schemes:
+  # name of the schematic
+  default:
+    # permission needed to use island
+    permission: usb.island.create
+    # small discription of the island
+    description: The default uSkyBlock island
+    # item to display in the GUI
+    displayItem: SAPLING
+    # optional, default true (true enabled in GUI, false disabled in GUI)
+    enabled: true
+    # optional, must be listed in ascending order
+    index: 2
+    # optional extra's that can be given per island
+    extraItems: ''
+    maxPartySize: 4
+    animals: 48
+    monsters: 50
+    villagers: 16
+    golems: 5
+  skySMP:
+    permission: usb.schematic.skysmp
+    description: The original SkySMP island
+    displayItem: GRASS
+    extraItems: 'OBSIDIAN:14 FLINT_AND_STEEL:1'
+    # Only get 90% of the normal score
+    scoreMultiply: 0.9
+    # But start with an offset of 40
+    scoreOffset: 40
+
 # This section allows donors to get specific perks
 #donor-perks:
 #  usb:
@@ -252,7 +291,7 @@ asyncworldedit:
 
   watchDog:
     # The maximum time to wait for AWE paste to complete (2m, 3m20s, etc.)
-    timeout: 5m
+    timeout: 15s
     # The number of ms between each heartbeat
     heartBeatMs: 2000
 
@@ -262,13 +301,21 @@ worldguard:
 
 
 nether:
-  enabled: false
+  enabled: true
+
+  terraform-enabled: true
 
   # The distance to search for valid terra-form location.
   terraform-distance: 7
 
+  height: 75
+
+  lava_level: 7
+
   activate-at:
     level: 100
+
+  schematicName: uSkyBlockNether
 
   # The probability of forming blocks
   terraform:
@@ -292,6 +339,7 @@ nether:
       - '{p=0.15}GLOWSTONE'
 
   spawn-chances:
+    enabled: true
     wither: 0.20
     skeleton: 0.10
     blaze: 0.20
@@ -304,12 +352,36 @@ tool-menu:
     BEDROCK: 'island spawn'
     WORKBENCH: 'challenges'
 
+# Placeholders - enable these to get placeholder substitution
+# usb_version
+# usb_island_level, usb_island_rank, usb_island_partysize_max, usb_island_partysize
+# usb_island_leader, usb_island_bans, usb_island_members, usb_island_trustees
+# usb_island_biome, usb_island_schematic
+# usb_island_location, usb_island_location_x, usb_island_location_y, usb_island_location_z
+# usb_island_golems_max, usb_island_monsters_max, usb_island_animals_max, usb_island_villagers_max,
+# usb_island_golems, usb_island_monsters, usb_island_animals, usb_island_villagers
+placeholder:
+  # Hooks into MVdWPlaceholderAPI
+  mvdwplaceholderapi: false
+  # uSkyBlock native placeholders for chat messages and format
+  chatplaceholder: false
+  # uSkyBlock native placeholders for server-commands
+  servercommandplaceholder: false
+
 # DO NOT TOUCH THE FIELDS BELOW
-version: 37
+version: 51
 force-replace:
   options.party.invite-timeout: 100
   options.island.islandTeleportDelay: 5
+  options.island.useOldIslands: false
+  options.island.schematicName: yourschematichere
 move-nodes:
   options.restart.confirmation: confirmation.is restart
   options.party.leave.confirmation: confirmation.is leave
+```
+In case of added custom island in the `island-schemes` section you can add the following code to prevent it from updating
+```
+# this will ignore island-schemes from updating
+merge-ignore:
+  - 'island-schemes'
 ```
