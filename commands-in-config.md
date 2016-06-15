@@ -1,3 +1,5 @@
+![uSkyblock-Revived](http://i.imgur.com/JbSV18m.png)
+
 In various places, the uSkyBlock plugin supports the server-administrator to configure specific custom commands.
 
 These include:
