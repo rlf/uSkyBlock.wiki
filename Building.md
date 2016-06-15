@@ -1,3 +1,5 @@
+![uSkyblock-Revived](http://i.imgur.com/JbSV18m.png)
+
 How to manually build a uSkyBlock jar-file (release).
 
 # Requirements
