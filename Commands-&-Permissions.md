@@ -1,3 +1,5 @@
+![uSkyblock-Revived](http://i.imgur.com/JbSV18m.png)
+
 Commands in uSkyBlock is divided into 3 main categories 
 * **/island** _the main island-menu_
 * **/challenges** _completion of challenges_
