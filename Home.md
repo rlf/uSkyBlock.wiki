@@ -31,7 +31,7 @@ Please do not use the words **"I use/got the latest version"** as this aint tell
 
 The following plugins make use of our API:
 
-* [ScoreboeardStats](http://dev.bukkit.org/bukkit-plugins/scoreboardstats/) (update comming soon)
+* [ScoreboardStats](http://dev.bukkit.org/bukkit-plugins/scoreboardstats/) (update comming soon)
 * [LeaderHeads](http://www.spigotmc.org/resources/leaderheads.2079/) (Premium plugin on Spigot)
 * [DeluxeChat](http://www.spigotmc.org/resources/deluxechat.1277/) (Premium plugin on Spigot)
 * [FeatherBoard](http://www.spigotmc.org/resources/featherboard.2691/) (Premium plugin on Spigot)
