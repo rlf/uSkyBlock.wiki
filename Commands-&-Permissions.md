@@ -1,26 +1,19 @@
-Commands in uSkyBlock is divided into 3 main categories `/is` the main island-menu, `/c` completion of challenges and `/usb` which controls access to most admin-commands.
+Commands in uSkyBlock is divided into 3 main categories 
+* **/island** _the main island-menu_
+* **/challenges** _completion of challenges_
+* **/usb** _which controls access to most admin/mod-commands_
 
 The first 2 will launch an inventory-based GUI, if invoked without arguments.
 
-Common for all commands, when used without the UI, is tab-completion and the use of `/cmd help` for displaying additional help.
+Common for all commands, when used without the UI, is tab-completion and the use of **/usb help** for displaying additional help.
 
-## `/is` or (`/island`, `/sb`, `/skyblock`)
+ **/island** or (**/is**, **/sb**, **/skyblock**)<br>
 This is the main command, which will show a UI if invoked without arguments.
 
-If invoked with arguments (i.e. `/is ?`) the below screendump is shown.
-
-**Note:** The permission-nodes are only shown to OPed users.
-![/is help](images/is_page1.png)
-![/is help 2](images/is_page2.png)
-
-## `/usb` or (`/dev`)
-![/usb](images/usb_page1.png)
-![/usb ? 2](images/usb_page2.png)
-
-## `/c` or (`/challenges`, `/challenge`)
+ **/challenge** or (**/challenges**, **/c**)<br>
 Displays current challenges, and supports completion of challenges.
 
-# Commands dumped with /usb doc
+This is a list of commands and their permissions 
 ```
 Command                                        | Permission           | Description                                     
 -----------------------------------------------+----------------------+-------------------------------------------------
@@ -109,3 +102,18 @@ Command                                        | Permission           | Descript
 /usb wg unload                                 |                      | load the region chunks                          
 /usb wg update                                 |                      | update the WG regions                            
 ```
+This file can be obtained with the command **/usb doc** (with OP or when having the permission _usb.admin.doc_).
+
+---
+
+This is the old system to check for commands and permissions. This still works for a quick lookup while ingame.<br>
+If invoked with arguments (i.e. `/is ?`) the below screendump is shown.
+
+**/is ?**
+![/is help](images/is_page1.png)
+![/is help 2](images/is_page2.png)
+
+**/usb**
+![/usb](images/usb_page1.png)
+![/usb ? 2](images/usb_page2.png)
+**Note:** _The permission-nodes are only shown to OPed users._
