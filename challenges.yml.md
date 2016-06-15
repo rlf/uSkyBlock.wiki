@@ -8,7 +8,7 @@ The first section of the configuration file is used to setup default-values and 
 # Ranks
 Ranks consist of some basic information (`name`, `displayItem`) and a list of challenges.
 
-A Rank can have some requirements (`requires`) to under which circumstances it becomes available.
+A rank can have some requirements (`requires`) to under which circumstances it becomes available.
 
 # About the Challenge GUI
 
@@ -37,9 +37,7 @@ To be able to use the challenges your players need the _**usb.island.challenges*
 Access the challenges by using **/challenge** or **/c**. See information about a challenge by using **/challenge [challengename]**.<br>
 Attempt to complete a challenge by using **/challenge complete [challengename]** or **/c c [challengename]** for short.
 
-
-This is the default challenges.yml.<br>
-When updating the uSkyblock plugin it will merge with the current challenges.yml but it will loose the explanations, meaning all the text starting with the # will be gone then. 
+This is the default challenges.yml.<br> 
 
 ```
 # [true/false] Enable the use of the challenges command.
