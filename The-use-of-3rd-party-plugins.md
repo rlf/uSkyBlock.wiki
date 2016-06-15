@@ -1,4 +1,4 @@
-![uSkyblock-Revived](http://i.imgur.com/ayEiaCi.jpg|uSkyblock-revived)
+![uSkyblock-Revived](http://i.imgur.com/JbSV18m.png)
 
 ### uSkyblock 3rd party plugins
 
