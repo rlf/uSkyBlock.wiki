@@ -1,4 +1,4 @@
-![uSkyblock-Revived](http://i.imgur.com/ayEiaCi.jpg|uSkyblock-revived)
+![uSkyblock-Revived](http://i.imgur.com/JbSV18m.png)
 
 The `challenges.yml` file contains both some default configuration of challenges, as well as the actual challenges and ranks.
 
