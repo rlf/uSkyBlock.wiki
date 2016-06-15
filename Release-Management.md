@@ -1,3 +1,5 @@
+![uSkyblock-Revived](http://i.imgur.com/JbSV18m.png)
+
 # Versioning Scheme
 We follow a versioning scheme that is somewhat ever changing.
 
