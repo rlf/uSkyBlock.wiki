@@ -1,3 +1,5 @@
+![uSkyblock-Revived](http://i.imgur.com/JbSV18m.png)
+
 Since we have quite often experienced regressions, this document aims at specifying both a minimal and a more comprehensive list of test-cases that should be executed (manually) before releasing minor or major versions of uSkyBlock.
 
 # Basic Usage
