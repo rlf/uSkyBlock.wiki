@@ -55,3 +55,5 @@ This plugin utilizes Hidendra's plugin metrics system, which means that the foll
 * The core count for the CPU
 * The number of players online
 * The Metrics version
+
+![Metrics](http://i.mcstats.org/uSkyBlock/Global+Statistics.png)
