@@ -6,7 +6,6 @@
     * [[levelConfig.yml]]
     * [[commands in config]]
   * [[Commands & Permissions]]
-  * [[Usage]]
 * Advanced
   * [[Custom Island Schematic|Custom-Island]]
   * [[Nether|Nether and uSkyBlock]]
