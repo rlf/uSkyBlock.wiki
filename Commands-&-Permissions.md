@@ -9,10 +9,10 @@ The first 2 will launch an inventory-based GUI, if invoked without arguments.
 
 Common for all commands, when used without the UI, is tab-completion and the use of **/usb help** for displaying additional help.
 
- **/island** or (**/is**, **/sb**, **/skyblock**)<br>
+ **/island** or one of it's alternative **/is**, **/sb** or **/skyblock**<br>
 This is the main command, which will show a UI if invoked without arguments.
 
- **/challenge** or (**/challenges**, **/c**)<br>
+ **/challenge** or one of it's alternative **/challenges** or **/c**<br>
 Displays current challenges, and supports completion of challenges.
 
 This is a list of commands and their permissions 
