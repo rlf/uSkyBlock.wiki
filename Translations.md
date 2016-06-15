@@ -1,4 +1,4 @@
-![uSkyblock-Revived](http://i.imgur.com/ayEiaCi.jpg|uSkyblock-revived)
+![uSkyblock-Revived](http://i.imgur.com/JbSV18m.png)
 
 The uSkyBlock uses gettext for generating translations for different languages.
 
