@@ -102,7 +102,7 @@ Command                                        | Permission           | Descript
 /usb wg unload                                 |                      | load the region chunks                          
 /usb wg update                                 |                      | update the WG regions                            
 ```
-This file can be obtained with the command **/usb doc** (with OP or when having the permission _usb.admin.doc_).
+This file can be obtained with the command **/usb doc** (with _OP_ or when having the permission _usb.admin.doc_).
 
 ---
 
