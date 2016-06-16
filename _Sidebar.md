@@ -19,6 +19,7 @@
   * [[SkyGrid]]
 * Development / Contributing
   * [[uSkyBlock API|uSkyBlock-API]]
+  * [[Coding-Guidelines]]
   * [[Translations]]
   * [[Building]]
   * [[Release Management]]
