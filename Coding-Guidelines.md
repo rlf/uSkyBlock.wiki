@@ -8,6 +8,7 @@ The following coding guidelines must be followed for any contributions to uSkyBl
   * CAPITALS: Denote **constants** (`static final` or `enum`).
   * UpperCamelCase: Denote **classes** (never variables)
   * lowerCamelCase: Denote **variables**, **fields** or **methods**. All IDEs can distinguish between the three, and methods will always have paranthesis at the end.
+* Don't use * imports - it makes merging much harder
 
 ### Examples
 ```java
