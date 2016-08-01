@@ -38,6 +38,8 @@ Groups can be *limited*, either by imposing a hard limit (`blockLimits`) or by s
 ## Party
 Island-owners can cooperate with other players, either by inviting them to join their island (`/is invite <name>`) or by allowing them to build/farm/help on their island `/is trust <name>`.
 
+Additionally, an *island wide chat* or *party wide chat* is available using `/istalk` or `/ptalk`.
+
 ## Grief Prevention
 A detailed feature-set allows server-owners to disable certain types of griefing.
 
