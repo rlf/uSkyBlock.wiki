@@ -11,6 +11,7 @@ It might not be complete, but it will out-line the major features.
 * [Customizable Island Scoring](#island-score)
 * [Social Party Features](#party)
 * [Advanced Grief Prevention](#grief-prevention)
+* [Nether](#nether)
 
 ## GUI
 The plugin has a user-friendly Graphical User Interface (GUI), which can be accessed by either invoking the `/is` command, or by right-clicking a `chest` with an `oak sapling`.
@@ -52,3 +53,15 @@ Only `members` or `trustees` can:
 * take fall damage
 * take fire damage
 * drop items
+
+## Nether
+uSkyBlock supports allowing the player to also get a "skyblock feeling" when entering the Nether.
+
+A custom-schematic can be provided, and a custom "terra-forming" (fully configurable) allows players to randomly generate new blocks, when they mine the existing ones in the nether.
+
+Additionally, server-admins can control custom-spawning on nether-bricks, allowing players to build their own nether-fortresses, and farm wither-skulls, blazes and similar mobs on their own "nether-island".
+
+## Custom Schematics
+Server owners can supply custom-schematics, to either change the default skyblock game-play, or allow for different starting points. These can also have custom nether-counter-parts for when the player reaches the nether.
+
+To counter the disadvantage such schematics can have on the [island scoring](#island-score), each custom-schematic can be assigned both a `scoreMultiply` and a `scoreOffset` - to allow differently sized starting-islands, to still compete on the top-10 list.
