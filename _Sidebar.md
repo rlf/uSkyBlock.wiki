@@ -1,4 +1,5 @@
 * [[Getting Started|Home]]
+  * [[Features]]
   * [[Installation]]
   * [[Configuration]]
     * [[config.yml]]
