@@ -55,6 +55,8 @@ Only `members` or `trustees` can:
 * take fire damage
 * drop items
 
+Additionally server-owners can control how many mobs of different types, each island is allowed to spawn. This can also be controlled using [perks](#advanced-perk-system).
+
 ## Nether
 uSkyBlock supports allowing the player to also get a "skyblock feeling" when entering the Nether.
 
@@ -66,3 +68,13 @@ Additionally, server-admins can control custom-spawning on nether-bricks, allowi
 Server owners can supply custom-schematics, to either change the default skyblock game-play, or allow for different starting points. These can also have custom nether-counter-parts for when the player reaches the nether.
 
 To counter the disadvantage such schematics can have on the [island scoring](#island-score), each custom-schematic can be assigned both a `scoreMultiply` and a `scoreOffset` - to allow differently sized starting-islands, to still compete on the top-10 list.
+
+## Advanced Perk System
+Almost all perks that can be configured in the plugin, can be controlled by adding permission-nodes to the `config.yml`.
+That is, access to:
+* Biomes
+* Schematics
+* ExtraItems - get some extra goodies in the starting chest
+* Max-Mobs (animals, mobs, golems, villagers)
+* Reduced Hunger
+* Bonus on XP/Currency rewards
