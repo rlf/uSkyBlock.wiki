@@ -12,6 +12,7 @@ It might not be complete, but it will out-line the major features.
 * [Social Party Features](#party)
 * [Advanced Grief Prevention](#grief-prevention)
 * [Nether](#nether)
+* [Custom Schematics](#custom-schematics)
 
 ## GUI
 The plugin has a user-friendly Graphical User Interface (GUI), which can be accessed by either invoking the `/is` command, or by right-clicking a `chest` with an `oak sapling`.
