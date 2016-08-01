@@ -1,3 +1,5 @@
+![uSkyblock-Revived](http://i.imgur.com/JbSV18m.png)
+
 This page tries to list the features provided by uSkyBlock.
 
 It might not be complete, but it will out-line the major features.
