@@ -46,6 +46,7 @@ Once the .po file has been translated, post the .po file back to uSkyBlock, by e
 Once the .po file has been approved and merged to the uSkyBlock master, the translations will be available in the next release.
 
 **Testing the translation**
+
 Either place the newly created .po file in the `i18n.zip` file within the jar-file, or copy it to the `plugins/uSkyBlock/i18n` folder, once the plugin has been reloaded, the new translation should be available from the `/usb lang` command.
 
 **Disclaimer**
