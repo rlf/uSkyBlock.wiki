@@ -23,6 +23,7 @@
   * [[Coding-Guidelines]]
   * [[Translations]]
   * [[Building]]
+    * [[Developing using IntelliJ IDEA]]
   * [[Release Management]]
 * Test
   * [[Test Cases]]
