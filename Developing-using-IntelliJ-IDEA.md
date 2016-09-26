@@ -9,9 +9,11 @@ Go to http://www.oracle.com/technetwork/java/javase/downloads/index.html and dow
 
 ## Download and install GNU Gettext
 
-For windows users, go to https://mlocati.github.io/articles/gettext-iconv-windows.html and download the GNU Gettext installer of your choice (for other platforms, get it here: https://www.gnu.org/software/gettext/)
+For windows users, go to https://mlocati.github.io/articles/gettext-iconv-windows.html and download the GNU Gettext installer of your choice (for other platforms, get it here: https://www.gnu.org/software/gettext/).
 
 Install the program to a location, preferably one without spaces in the file-path (just makes your life easier).
+
+In this example: `C:\Programs\GNUGettext`
 
 Take note of the install-location!
 
