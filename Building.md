@@ -1,19 +1,15 @@
 ![uSkyblock-Revived](http://i.imgur.com/JbSV18m.png)
 
-How to manually build a uSkyBlock jar-file (release).
+First off, you need to decide whether you want to just build the plugin, or actively contribute to the plugin.
 
-# Requirements
-* Java Development Kit 7 (aka SDK)
-* Maven 2
-* Git 1.9
-* Gettext (https://www.gnu.org/software/gettext/)
-* A recent locally installed version of Bukkit 1.8 (to your $HOME/.m2 folder)
-    * or a local revision of the Spigot build (see http://www.spigotmc.org/threads/bukkit-craftbukkit-spigot-1-8.36598/)
+If you just want to build it, you can obtain the source-code directly from the `rlf/uSkyBlock` repository, if you want to contribute, you need to `fork` the repository, and fetch the source from your own (newly created) fork.
 
-## Configure Environment and Run Maven
-Note: If you are using the same environment, as the one you used to build Spigot, everything should simply compile,
-since all dependencies are already in your local maven repository.
+I've divided the "building-guide" into several pages, trying to keep the "common" parts away from the IDE-specific parts.
 
-1. Run `mvn install` in the uSkyBlock folder
-2. `target/uSkyBlock.jar` - plugin, ready for installation in Spigot/Bukkit
-3. `target/uSkyBlock-api.jar` - jar-file of the API only, only requirement for integrating against USB.
+## Step 1 - Install Requirements
+
+## Step 2 - Install an IDE
+
+## Step 3 - Edit/Commit/Push
+
+## Step 4 - Create a Pull-Request
