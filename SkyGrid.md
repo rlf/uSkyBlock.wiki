@@ -16,7 +16,7 @@ You will need the following:
 
 ## Installing
 1. Download and install the UltimateSkyGrid plugin (https://dev.bukkit.org/bukkit-plugins/ultimate-skygrid/files/19-ultimate-sky-gridv-0-2-31/)
-1. Download and install UlimateSkyBlock >= v2.5.9
+1. Download and install UlimateSkyBlock >= v2.7.2
 1. Start server
 1. Shutdown server
 1. Edit the configuration files as described below and place the schematics under `uSkyBlock/schematics`.
