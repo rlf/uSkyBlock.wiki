@@ -15,7 +15,7 @@ You will need the following:
 1. A spawn world different than the skyworld.
 
 ## Installing
-1. Download and install the UltimateSkyGrid plugin (https://github.com/rlf/UltimateSkyGrid/releases/tag/v0.2.1)
+1. Download and install the UltimateSkyGrid plugin (https://dev.bukkit.org/bukkit-plugins/ultimate-skygrid/files/19-ultimate-sky-gridv-0-2-31/)
 1. Download and install UlimateSkyBlock >= v2.5.9
 1. Start server
 1. Shutdown server
