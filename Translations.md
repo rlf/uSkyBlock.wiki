@@ -54,16 +54,3 @@ Either place the newly created .po file in the `i18n.zip` file within the jar-fi
 We can not be held responsible for translations not made by us.
 If in any case a translation is not correct you can contact us and we will deal with the matter as soon we can.
 In case of an translation on purpose being rude or inappropriate we will remove the translation.
-
-**Translated so far:**
-
-* Danish by R4zorax (94% done)
-* Dutch by Dutchy1001 (99.9% done)
-* Portuguese (Brazil) by _Rodrigo (85% done)
-* Russian by Egor (86% done)
-* French by TheWura (87% done)
-* Spanish by HeertzMC (94% done)
-* Pirate by R4zorax (99.9% done)
-* Chinese (Simplified) by Miku_Snow (wip 48% done)
-* German by Notker (wip 62% done)
-*
