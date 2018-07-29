@@ -10,7 +10,7 @@ These include:
 
 # Syntax
 
-```ABNF
+```
 [{p=<prob>}] [{d=<delay>}] [op:|console:] <command>
 ```
 The `[]` denotes optional arguments, the order IS significant, and `|´ denotes one OR the other.
