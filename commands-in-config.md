@@ -1,5 +1,7 @@
 ![uSkyblock-Revived](http://i.imgur.com/JbSV18m.png)
 
+**OBSOLETE: Using config-options only available before Bukkit 1.13 SHOULD BE UPDATED!**
+
 In various places, the uSkyBlock plugin supports the server-administrator to configure specific custom commands.
 
 These include:
