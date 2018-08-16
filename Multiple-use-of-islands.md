@@ -1,5 +1,7 @@
 ![uSkyblock-Revived](http://i.imgur.com/JbSV18m.png)
 
+**OBSOLETE: Using config-options only available before Bukkit 1.13 SHOULD BE UPDATED!**
+
 I got a question in github but it's best to be explained here so everyone can have the benefits of it.
 >
 alepalma wrote:<br>
