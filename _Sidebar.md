@@ -2,9 +2,9 @@
   * [[Features]]
   * [[Installation]]
   * [[Configuration]]
-    * [[config.yml]]
-    * [[challenges.yml]]
-    * [[levelConfig.yml]]
+    * [[config.yml|config]]
+    * [[challenges.yml|challenges]]
+    * [[levelConfig.yml|levelConfig]]
     * [[commands in config]]
   * [[Commands and Permissions]]
 * Advanced
