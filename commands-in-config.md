@@ -5,8 +5,8 @@
 In various places, the uSkyBlock plugin supports the server-administrator to configure specific custom commands.
 
 These include:
-* _rewards_ on challenges (See [[challenges.yml]])
-* _extra-menu-items_ in the main menu (See [[config.yml]])
+* _rewards_ on challenges (See [[challenges.yml Challenges]])
+* _extra-menu-items_ in the main menu (See [[config-yml]])
 * _tool-menu_ commands when interacting with blocks using a sapling (See [[config.yml]])
 * and when creating an island (See [[config.yml]])
 
