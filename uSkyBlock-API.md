@@ -8,8 +8,8 @@ First off, add the following to your `pom.xml`
 ```xml
 <repositories>
   <repository>
-    <id>uSkyBlock-mvn-repo</id>
-    <url>https://raw.github.com/rlf/uSkyBlock/mvn-repo/</url>
+    <id>github-uskyblock-api</id>
+    <url>https://raw.githubusercontent.com/uskyblock/uskyblock-repo/master/</url>
     <snapshots>
       <enabled>true</enabled>
       <updatePolicy>always</updatePolicy>
@@ -23,10 +23,10 @@ And in your dependency-section:
 <dependency>
   <groupId>com.github.rlf</groupId>
   <artifactId>uSkyBlock-API</artifactId>
-  <version>2.6.4</version>
+  <version>2.7.5</version>
 </dependency>
 ```
-If you are not using maven, grab the api-jar from the Releases, and put it in your classpath.
+If you are not using maven, grab the api-jar and put it in your classpath.
 
 ## Java Integration
 
