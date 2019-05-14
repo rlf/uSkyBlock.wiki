@@ -45,7 +45,7 @@ The following plugins are to enhance the uSkyblock Experience:
 
 ### Metrics
 
-This plugin utilizes Hidendra's plugin metrics system, which means that the following information is collected and sent to mcstats.org:
+This plugin utilizes bStats plugin metrics system, which means that the following information is collected and sent to bstats.org:
 * A unique identifier
 * The server's version of Java
 * Whether the server is in offline or online mode
@@ -55,5 +55,7 @@ This plugin utilizes Hidendra's plugin metrics system, which means that the foll
 * The core count for the CPU
 * The number of players online
 * The Metrics version
+
+uSkyBlock's full stats can be viewed [here](https://bstats.org/plugin/bukkit/uSkyBlock).
 
 ![Metrics](https://bstats.org/signatures/bukkit/uSkyBlock.svg)
