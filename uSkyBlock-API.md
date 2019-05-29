@@ -23,7 +23,7 @@ And in your dependency-section:
 <dependency>
   <groupId>com.github.rlf</groupId>
   <artifactId>uSkyBlock-API</artifactId>
-  <version>2.7.5</version>
+  <version>2.7.7</version>
 </dependency>
 ```
 If you are not using maven, grab the api-jar and put it in your classpath.
